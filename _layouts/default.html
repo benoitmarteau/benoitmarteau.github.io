@@ -65,7 +65,14 @@
   <div id="fig-lightbox" class="fig-lightbox" role="dialog" aria-modal="true" aria-labelledby="fig-lightbox-cap" hidden>
     <div class="fig-lightbox-backdrop" data-lightbox-close></div>
     <div class="fig-lightbox-dialog">
-      <button type="button" class="fig-lightbox-close" data-lightbox-close aria-label="Close figure preview">&times;</button>
+      <div class="fig-lightbox-bar">
+        <span id="fig-lightbox-count" class="fig-lightbox-count" aria-live="polite"></span>
+        <div class="fig-lightbox-actions">
+          <button type="button" class="fig-lightbox-btn" data-lightbox-prev aria-label="Previous figure">&larr;</button>
+          <button type="button" class="fig-lightbox-btn" data-lightbox-next aria-label="Next figure">&rarr;</button>
+          <button type="button" class="fig-lightbox-btn fig-lightbox-close" data-lightbox-close aria-label="Close figure preview">&times;</button>
+        </div>
+      </div>
       <img id="fig-lightbox-img" alt="">
       <p id="fig-lightbox-cap" class="fig-lightbox-cap"></p>
     </div>

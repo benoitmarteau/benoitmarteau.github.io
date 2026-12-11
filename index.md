@@ -9,12 +9,12 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
     <div class="bio-header">
       <div class="bio-text">
         <h1 class="bio-name">Benoit L. Marteau</h1>
-        <p class="bio-affil">Ph.D. Candidate, Electrical &amp; Computer Engineering &middot; Georgia Tech</p>
+        <p class="bio-affil">Ph.D. Candidate, ECE &middot; Georgia Tech (Expected 2027)</p>
         <p>
-          I am a final-year Ph.D. candidate at Georgia Tech, advised by <a href="https://miblab.bme.gatech.edu/" target="_blank" rel="noopener noreferrer">May D. Wang</a>. Before my Ph.D., I completed dual engineering degrees at Georgia Tech and Arts et M&eacute;tiers ParisTech, and worked on industrial IoT anomaly detection at Cisco Systems in France.
+          I study what it takes for AI systems to hold up in real clinical settings, from multi-hospital data harmonization and evidence-grounded evaluation to generative medical imaging and interactive 3D digital twins. I am a Ph.D. candidate at Georgia Tech advised by <a href="https://miblab.bme.gatech.edu/" target="_blank" rel="noopener noreferrer">May D. Wang</a>.
         </p>
         <p>
-          My research asks what it takes for AI systems to hold up in real clinical settings, from multi-hospital data quality and harmonization across OMOP and FHIR to generative medical imaging and interactive 3D and extended-reality digital twins. More recently, I have been exploring causal and autoregressive video world models (extending V-JEPA) for video understanding and embodied agents.
+          Currently, I am developing causal and autoregressive video world models (extending V-JEPA) for video understanding and embodied agents. Previously, I earned dual engineering degrees from Georgia Tech and Arts et M&eacute;tiers ParisTech, and worked on industrial IoT anomaly detection at Cisco Systems in France.
         </p>
         <div class="bio-links">
           <a href="mailto:bmarteau3@gatech.edu">Email</a>
@@ -43,7 +43,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
       <span class="section-hint">Click any figure to enlarge</span>
     </div>
 
-    <h3 class="sub-section-title">First &amp; Co-First Author</h3>
+    <h3 class="sub-section-title">Clinical Data Quality &amp; Evaluation</h3>
     <div class="selected-pub-list">
 
       <article class="selected-pub-row">
@@ -61,7 +61,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE EMBS Int. Conf. on Biomedical and Health Informatics (BHI), 2026</span>
           </div>
           <p class="pub-row-takeaway">
-            Evaluates clinical retrieval across 10,000 MIMIC-IV patients and five healthcare data standards (raw SQL, OMOP, and FHIR), showing that data representation shifts F1 by 0.44 to 0.60 whereas agentic scaffolding adds at most 0.24.
+            Benchmarks clinical agentic retrieval across 10,000 MIMIC-IV patients and five data standards, showing that data representation shifts F1 by 0.44 to 0.60 whereas agent scaffolding adds at most 0.24.
           </p>
           <div class="pub-row-links">
             <a href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -73,7 +73,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
       <article class="selected-pub-row">
         <div class="pub-thumb">
           <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/bhi2025_shriners.webp' | relative_url }}" data-zoom-cap="Multi-hospital OMOP CDM v5.4 data quality implementation across 22 Shriners Children's hospitals on Microsoft Fabric (IEEE BHI 2025)." aria-label="Enlarge figure: Shriners 22-Hospital Data Quality Framework">
-            <img src="{{ '/assets/img/papers/bhi2025_shriners.webp' | relative_url }}" alt="Architecture figure for Shriners multi-hospital OMOP data quality implementation study" loading="lazy">
+            <img src="{{ '/assets/img/papers/thumb_bhi2025_shriners.webp' | relative_url }}" alt="Multi-site OMOP data completeness profile across 22 Shriners Children's hospitals (Fig. 3, IEEE BHI 2025)" loading="lazy">
           </button>
         </div>
         <div class="pub-body">
@@ -85,7 +85,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE EMBS Int. Conf. on Biomedical and Health Informatics (BHI), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Ports 1,798 OHDSI Data Quality Dashboard SQL checks from R and Java to Python on Microsoft Fabric across 22 Shriners Children's hospitals (up to 750M data points), tracking OMOP CDM v5.4 pass-rate gains from 84.78% to 88.88%.
+            Ports 1,798 OHDSI Data Quality Dashboard checks to Python on Microsoft Fabric across 22 Shriners hospitals, lifting OMOP CDM v5.4 pass rates from 84.78% to 88.88%.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -94,6 +94,11 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
           </div>
         </div>
       </article>
+
+    </div>
+
+    <h3 class="sub-section-title">Generative Biomedical Imaging</h3>
+    <div class="selected-pub-list">
 
       <article class="selected-pub-row">
         <div class="pub-thumb">
@@ -110,7 +115,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>ACM Int. Conf. on Bioinformatics, Computational Biology and Health Informatics (BCB), 2023</span>
           </div>
           <p class="pub-row-takeaway">
-            Uses training-dynamics dataset cartography to diagnose augmented whole-slide pathology datasets, showing diffusion synthesis improves sFID 3.5x over GANs (337.7 to 97.6).
+            Diagnoses augmented whole-slide pathology datasets using training-dynamics cartography, demonstrating that diffusion synthesis improves sFID 3.5x over GANs (337.7 to 97.6) while isolating informative synthetic samples.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1145/3584371.3612980" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -122,7 +127,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
       <article class="selected-pub-row">
         <div class="pub-thumb">
           <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/isbi2025_virtualhe.webp' | relative_url }}" data-zoom-cap="Virtual H&amp;E staining generated from 58-marker multiplexed immunofluorescence imaging using a U-Net (IEEE ISBI 2025)." aria-label="Enlarge figure: Virtual H&amp;E Staining">
-            <img src="{{ '/assets/img/papers/isbi2025_virtualhe.webp' | relative_url }}" alt="Virtual H&amp;E generation from multiplexed immunofluorescence imaging figure from IEEE ISBI 2025" loading="lazy">
+            <img src="{{ '/assets/img/papers/thumb_isbi2025_virtualhe.webp' | relative_url }}" alt="Reconstruction pipeline translating 58-marker multiplexed immunofluorescence into virtual H&amp;E pathology stains (Fig. 1b, IEEE ISBI 2025)" loading="lazy">
           </button>
         </div>
         <div class="pub-body">
@@ -134,13 +139,18 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE Int. Symp. on Biomedical Imaging (ISBI), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Translates 58-marker multiplexed immunofluorescence tissue images into virtual H&amp;E pathology stains with a U-Net, cutting training time by 44% relative to a GAN baseline.
+            Translates 58-marker multiplexed immunofluorescence tissue images into virtual H&amp;E pathology stains with a U-Net, cutting training time by 44% compared with a GAN baseline.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ISBI60581.2025.10981135" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
         </div>
       </article>
+
+    </div>
+
+    <h3 class="sub-section-title">Interactive 3D &amp; Clinical Digital Twins</h3>
+    <div class="selected-pub-list">
 
       <article class="selected-pub-row">
         <div class="pub-thumb">
@@ -157,7 +167,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Meta Quest 3 clinical system linking structured FHIR patient records with an existing 3D spine CT segmentation workflow, extended with our open-source 2D-to-3D extraction pipeline.
+            Connects structured FHIR patient records with 3D spine CT segmentation on Meta Quest 3, extended with an open-source 2D-to-3D extraction pipeline for surgical planning.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ICIR68135.2025.11361561" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -182,7 +192,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Voice-driven 3D object generation pipeline connecting speech recognition, image synthesis, and image-to-3D mesh reconstruction inside a Meta Quest 3 rehabilitation environment.
+            Generates personalized 3D objects from spoken prompts by chaining speech recognition, image synthesis, and image-to-3D reconstruction inside a Meta Quest 3 rehabilitation environment.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ICIR68135.2025.11361600" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -205,7 +215,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2024</span>
           </div>
           <p class="pub-row-takeaway">
-            Multimodal neurology digital twin combining MRI reconstruction and eLORETA EEG source localization inside an interactive 3D extended-reality scene built with Emory collaborators.
+            Integrates MRI reconstruction and eLORETA EEG source localization into an interactive 3D neurology digital twin built in extended reality with Emory clinicians.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ICIR64558.2024.10976965" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -216,7 +226,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
       <article class="selected-pub-row">
         <div class="pub-thumb">
           <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2022_idtvr.webp' | relative_url }}" data-zoom-cap="IDTVR (IEEE ICIR 2022 Best Paper Award): cloud-IoT interactive digital twin linking ESP32 telemetry over Azure IoT Hub with Unity VR." aria-label="Enlarge figure: IDTVR Cloud Interactive Digital Twin">
-            <img src="{{ '/assets/img/papers/icir2022_idtvr.webp' | relative_url }}" alt="Cloud-IoT interactive digital twin framework figure from IDTVR" loading="lazy">
+            <img src="{{ '/assets/img/papers/thumb_icir2022_idtvr.webp' | relative_url }}" alt="Cloud-to-VR architecture linking Azure IoT telemetry with Unity digital twins (Fig. 1, IDTVR, IEEE ICIR 2022)" loading="lazy">
           </button>
         </div>
         <div class="pub-body">
@@ -230,7 +240,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span class="award-text">Best Paper Award</span>
           </div>
           <p class="pub-row-takeaway">
-            Cloud-IoT interactive digital twin streaming ESP32 sensor telemetry through Azure IoT Hub to cloud ML inference and 1:1 photogrammetry models in Unity VR.
+            Streams ESP32 sensor telemetry through Azure IoT Hub to cloud ML inference and 1:1 photogrammetry models inside Unity VR for real-time physical-digital synchronization.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ICIR55739.2022.00020" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -258,7 +268,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>Advances in Neural Information Processing Systems (NeurIPS), 2026</span>
           </div>
           <p class="pub-row-takeaway">
-            Manifold-embedded EEG representations harmonizing heterogeneous clinical electrode montages across hospital cohorts into a shared channel-agnostic foundation space.
+            Embeds heterogeneous clinical EEG montages onto a shared manifold, enabling channel-agnostic foundation modeling that generalizes reliably across hospitals with different electrode layouts.
           </p>
           <div class="pub-row-links">
             <a href="https://openreview.net/forum?id=pf1CbF5JeQ" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -283,7 +293,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span class="award-text">Best Paper Award</span>
           </div>
           <p class="pub-row-takeaway">
-            Bidirectional XR-to-FHIR gateway extending our EXR architecture so in-headset clinical measurements and annotations synchronize back to live EHR workflows.
+            Extends the EXR platform with a bidirectional XR-to-FHIR gateway so measurements and annotations captured inside the headset synchronize back to live clinical EHR records.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ICIR70631.2026.11628125" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -306,7 +316,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>Findings of the Association for Computational Linguistics (ACL), 2026</span>
           </div>
           <p class="pub-row-takeaway">
-            Sparse evidence search for faithful multimodal clinical grounding; matched-sparsity experiments retain 98%+ AUROC from five evidence units and show a 109M model outperforming zero-shot LLMs up to 70B.
+            Performs sparse evidence search for faithful multimodal clinical grounding, retaining over 98% AUROC from five evidence units and allowing a 109M model to outperform 70B zero-shot LLMs.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.18653/v1/2026.findings-acl.1460" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -322,7 +332,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
   <div class="container">
     <h2 class="section-title">Publications</h2>
     <p class="section-lead">
-      Chronological list (<code>*</code> denotes equal contribution). Full citation metrics are available on <a href="https://scholar.google.com/citations?user=zZOwNpAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+      Chronological list (<span class="footnote-star">*</span> denotes equal contribution). Full citation metrics are available on <a href="https://scholar.google.com/citations?user=zZOwNpAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
     </p>
 
     <div class="pub-controls-inline" aria-label="Filter publications">
@@ -333,8 +343,8 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
         <button type="button" class="filter-tab" data-pub-filter="journal">Journals (8)</button>
       </div>
       <div class="pub-search-wrap">
-        <input type="search" id="pub-search" class="pub-search-input" placeholder="Search..." aria-label="Search publications">
-        <span id="pub-count" class="pub-count">Showing 50 of 50</span>
+        <span id="pub-count" class="pub-count" aria-live="polite" hidden></span>
+        <input type="search" id="pub-search" class="pub-search-input" placeholder="Filter..." aria-label="Filter publications">
       </div>
     </div>
 
@@ -376,19 +386,8 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             {% endif %}
           </div>
           <div class="pub-meta-line">
-            {{ pub.authors }}. <em>{{ pub.venue }}</em>{% if pub.doi and pub.doi != "" %} doi: <a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener noreferrer">{{ pub.doi }}</a>.{% endif %}
-          </div>
-          <div class="pub-links-inline">
-            {% if pub.link and pub.link != "" %}
-              <a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">Paper</a>
-            {% endif %}
-            {% if pub.pmid and pub.pmid != "" %}
-              <a href="https://pubmed.ncbi.nlm.nih.gov/{{ pub.pmid }}/" target="_blank" rel="noopener noreferrer">PMID: {{ pub.pmid }}</a>
-            {% endif %}
-            {% if pub.pmcid and pub.pmcid != "" %}
-              <a href="https://pmc.ncbi.nlm.nih.gov/articles/{{ pub.pmcid }}/" target="_blank" rel="noopener noreferrer">{{ pub.pmcid }}</a>
-            {% endif %}
-            <button type="button" class="bib-btn" data-copy-bib="{{ pub.id }}">BibTeX</button>
+            {{ pub.authors }}. <em>{{ pub.venue }}</em>
+            <span class="pub-inline-actions">{% if pub.link and pub.link != "" %}<a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">Paper</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}{% if pub.pmid and pub.pmid != "" %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ pub.pmid }}/" target="_blank" rel="noopener noreferrer">PMID: {{ pub.pmid }}</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}{% if pub.pmcid and pub.pmcid != "" %}<a href="https://pmc.ncbi.nlm.nih.gov/articles/{{ pub.pmcid }}/" target="_blank" rel="noopener noreferrer">{{ pub.pmcid }}</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}<button type="button" class="bib-btn" data-copy-bib="{{ pub.id }}">BibTeX</button></span>
           </div>
         </li>
       {% endfor %}
@@ -412,8 +411,8 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
         <ul class="cv-list">
           <li class="cv-item">
             <div class="cv-head">
-              <strong>Ph.D. Candidate, Electrical &amp; Computer Engineering</strong>
-              <span class="cv-date">2022 to 2027</span>
+              <strong>Ph.D. Candidate, ECE</strong>
+              <span class="cv-date">2022 to Expected 2027</span>
             </div>
             <div class="cv-org">Georgia Institute of Technology &middot; Bio-MIBLab (May D. Wang)</div>
             <p class="cv-desc">Graduate Research Assistant and Lab Manager (volunteer from Fall 2021). Manage the NVIDIA H200/H100 SLURM cluster, container workflows, and Azure cloud for a 50-person lab, and mentor 20+ students.</p>
@@ -465,9 +464,9 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
           <li class="cv-item">
             <div class="cv-head">
               <strong>Fellowships &amp; Recognition</strong>
-              <span class="cv-date">2017 to 2025</span>
+              <span class="cv-date">2019 to 2025</span>
             </div>
-            <p class="cv-desc">NSF-EMBS-Google NextGen Scholar Recognition (IEEE BHI 2025); NSF Travel Award (2024); ECE-Coulter Fellowship (Georgia Tech, 2019); 3rd Place, Dassault UAV Challenge (2017).</p>
+            <p class="cv-desc">NSF-EMBS-Google NextGen Scholar Recognition (IEEE BHI 2025); NSF Travel Award (2024); ECE-Coulter Fellowship (Georgia Tech, 2019).</p>
           </li>
           <li class="cv-item">
             <div class="cv-head">
