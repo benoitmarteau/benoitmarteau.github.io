@@ -470,6 +470,16 @@ input:focus-visible {
   text-wrap: pretty;
 }
 
+.pub-row-takeaway a {
+  color: var(--ink-secondary);
+  text-decoration-color: var(--rule-input);
+}
+
+.pub-row-takeaway a:hover {
+  color: var(--link);
+  text-decoration-color: var(--link);
+}
+
 .pub-row-links {
   display: flex;
   flex-wrap: wrap;
