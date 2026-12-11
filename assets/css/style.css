@@ -258,8 +258,15 @@ summary:focus-visible {
 }
 
 .bio-text p.bio-affil {
-  margin: 0 0 1.05rem;
+  margin: 0 0 0.85rem;
   color: var(--ink-subtle);
+}
+
+.bio-text p.bio-summary-line {
+  font-size: 0.9rem;
+  color: var(--ink-subtle);
+  margin: 0.55rem 0 0;
+  line-height: 1.5;
 }
 
 .bio-text p:last-of-type {
@@ -278,7 +285,7 @@ summary:focus-visible {
   gap: 0.45rem 0.65rem;
   font-size: 0.92rem;
   font-weight: 500;
-  margin-top: 1.1rem;
+  margin-top: 0.9rem;
 }
 
 .bio-links a {
@@ -358,28 +365,24 @@ summary:focus-visible {
 .direction-list {
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 0.68rem;
 }
 
 .direction-item {
   border-left: 3px solid var(--border-strong);
-  padding-left: 0.95rem;
+  padding-left: 0.9rem;
 }
 
 .direction-item:nth-child(1) {
-  border-left-color: #0d9488;
+  border-left-color: #1d4ed8;
 }
 
 .direction-item:nth-child(2) {
-  border-left-color: #1d4ed8;
+  border-left-color: #0d9488;
 }
 
 .direction-item:nth-child(3) {
   border-left-color: #b45309;
-}
-
-.direction-item:nth-child(4) {
-  border-left-color: #4f46e5;
 }
 
 .direction-item h3,
@@ -393,28 +396,12 @@ summary:focus-visible {
 
 .direction-item p {
   margin: 0;
-  font-size: 0.93rem;
+  font-size: 0.92rem;
   color: var(--ink-secondary);
-  line-height: 1.6;
+  line-height: 1.56;
 }
 
 .direction-item strong {
-  color: var(--ink-heading);
-  font-weight: 650;
-}
-
-.ongoing-note {
-  background: var(--bg-soft);
-  border-left: 3px solid var(--link);
-  padding: 0.7rem 0.95rem;
-  font-size: 0.91rem;
-  color: var(--ink-secondary);
-  margin: 1.1rem 0 0;
-  border-radius: 0 6px 6px 0;
-  line-height: 1.6;
-}
-
-.ongoing-note strong {
   color: var(--ink-heading);
   font-weight: 650;
 }
@@ -515,106 +502,6 @@ summary:focus-visible {
 }
 
 /* ==========================================================================
-   Featured Interactive Benchmark (#benchmark)
-   ========================================================================== */
-
-.benchmark-feature,
-#benchmark .demo-entry {
-  background: var(--bg-tint);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--link);
-  border-radius: 0 8px 8px 0;
-  padding: 1.25rem 1.4rem;
-  margin-top: 0.75rem;
-}
-
-#benchmark .demo-entry:first-child {
-  padding-top: 1.25rem;
-}
-
-#benchmark .demo-entry:last-child {
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.benchmark-feature-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.4rem 0.75rem;
-  margin-bottom: 0.45rem;
-}
-
-.benchmark-feature h3,
-.benchmark-feature-title {
-  font-size: 1.05rem;
-  font-weight: 680;
-  color: var(--ink-heading);
-  margin: 0 0 0.4rem;
-  line-height: 1.38;
-}
-
-.benchmark-feature-head h3,
-.benchmark-feature-head .benchmark-feature-title {
-  margin: 0;
-}
-
-.benchmark-feature p,
-.benchmark-feature-desc {
-  font-size: 0.92rem;
-  color: var(--ink-secondary);
-  margin: 0 0 0.85rem;
-  line-height: 1.62;
-}
-
-.benchmark-feature p:last-child {
-  margin-bottom: 0;
-}
-
-.benchmark-feature-stats,
-.benchmark-meta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0 0 0.9rem;
-}
-
-.benchmark-feature-links,
-.benchmark-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.95rem;
-  font-size: 0.87rem;
-  font-weight: 550;
-}
-
-.benchmark-feature-links a,
-.benchmark-actions a {
-  color: var(--link);
-  text-decoration: none;
-}
-
-.benchmark-feature-links a:hover,
-.benchmark-actions a:hover {
-  color: var(--link-hover);
-  text-decoration: underline;
-}
-
-.benchmark-feature-links a.inline-link-pill,
-.benchmark-actions a.inline-link-pill {
-  color: var(--accent-ink);
-  text-decoration: none;
-}
-
-.benchmark-feature-links a.inline-link-pill:hover,
-.benchmark-actions a.inline-link-pill:hover {
-  color: var(--accent-ink);
-  text-decoration: none;
-}
-
-/* ==========================================================================
    Selected Publications (Jon Barron / Stanford Media-Row Layout)
    ========================================================================== */
 
@@ -632,28 +519,6 @@ summary:focus-visible {
 .section-title + .sub-section-title,
 .section-lead + .sub-section-title {
   margin-top: 0.85rem;
-}
-
-.coauthor-more-note {
-  margin: 1.15rem 0 0;
-  padding: 0.72rem 0.95rem;
-  background: var(--bg-tint);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  font-size: 0.86rem;
-  color: var(--ink-subtle);
-  line-height: 1.56;
-}
-
-.coauthor-more-note a {
-  color: var(--link);
-  font-weight: 550;
-  text-decoration: none;
-}
-
-.coauthor-more-note a:hover {
-  color: var(--link-hover);
-  text-decoration: underline;
 }
 
 .selected-pub-list {
@@ -1513,11 +1378,6 @@ body.lightbox-open {
   .pub-thumb img,
   .selected-pub-row .fig-zoom-trigger img {
     max-height: 220px;
-  }
-
-  .benchmark-feature,
-  #benchmark .demo-entry {
-    padding: 1rem 1.05rem;
   }
 
   .fig-lightbox {

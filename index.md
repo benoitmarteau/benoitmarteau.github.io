@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Benoit L. Marteau"
-description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia Tech researching self-supervised video and 3D world models, generative medical imaging, data-aware calibration, and 3D/XR digital twins."
+description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia Tech researching trustworthy data and model evaluation, generative medical imaging, video world models, and 3D/XR digital twins."
 ---
 
 <section class="bio-section">
@@ -11,10 +11,10 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
         <h1 class="bio-name">Benoit L. Marteau</h1>
         <p class="bio-affil">Ph.D. Candidate in Electrical &amp; Computer Engineering &middot; Georgia Institute of Technology</p>
         <p>
-          Ph.D. Candidate in Electrical and Computer Engineering at <strong>Georgia Institute of Technology</strong> (Bio-MIBLab, advised by Dr. May D. Wang; GPA 4.0/4.0, expected 2027), with a dual M.S. in ECE from Georgia Tech and <em>Dipl&ocirc;me d'Ing&eacute;nieur</em> from <strong>Arts et M&eacute;tiers ParisTech</strong>, and prior industry experience as a Software Engineer Intern in industrial IoT ML security at <strong>Cisco Systems</strong>. My first-author research spans <strong>self-supervised video and 3D world models</strong>, <strong>generative medical imaging and dataset cartography</strong>, <strong>data-aware uncertainty calibration and multi-hospital data infrastructure</strong>, and <strong>3D/XR digital twins</strong>. Currently, I am developing causal and autoregressive video world models (extending V-JEPA), with applications to video understanding and embodied agents.
+          I am a Ph.D. candidate in ECE at <strong>Georgia Tech</strong> (advised by Dr. May D. Wang), with a dual degree from <strong>Arts et M&eacute;tiers ParisTech</strong> and prior SWE experience at <strong>Cisco Systems</strong>. My research spans <strong>trustworthy data and model evaluation</strong>, <strong>generative medical imaging</strong>, and <strong>3D/XR digital twins</strong>. Currently, I am developing causal and autoregressive video world models (extending V-JEPA), with applications to video understanding and embodied agents.
         </p>
-        <p>
-          <strong>11 peer-reviewed first or co-first publications</strong> plus <strong>2 first-author manuscripts under review</strong>, within <strong>50 total publications and preprints</strong> (<strong>235+ citations</strong>, including <strong>2 IEEE ICIR Best Paper Awards</strong>: 1 co-first and 1 third author), alongside co-authored papers at <strong>NeurIPS 2026</strong>, <strong>EMNLP 2026</strong>, <strong>ACL 2026 Findings</strong>, and <strong>IJCNLP-AACL 2026</strong>. <em>Open to 2027 Research Scientist, Applied Scientist, and ML Engineer roles (Ph.D. internships and full-time; U.S. Citizen).</em>
+        <p class="bio-summary-line">
+          11 first/co-first papers &middot; 50 publications (235+ citations, 2 IEEE ICIR Best Paper Awards) &middot; Open to 2027 Scientist &amp; ML roles (U.S. Citizen)
         </p>
         <div class="bio-links">
           <a href="mailto:bmarteau3@gatech.edu">Email</a>
@@ -45,11 +45,11 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
   <div class="container">
     <h2 class="section-title">Research Direction</h2>
     <p class="section-lead">
-      Modern AI models often achieve strong aggregate scores by exploiting shortcuts: video detectors latch onto autoencoder pixel traces, generative pipelines inherit noisy training slices, and clinical agents break silently across hospital data schemas. My first-author research connects representation fidelity, data-aware reliability, and interactive 3D deployment into one coherent program:
+      My Ph.D. connects multi-site data quality, confound-controlled evaluation and synthesis, and interactive 3D deployment:
     </p>
 
     <div class="research-diagram-wrap">
-      <svg viewBox="0 0 840 162" role="img" aria-label="Three-stage research program: World Models and Imaging Fidelity, Calibration and Multi-Hospital Infrastructure, and 3D/XR Biomedical Digital Twins">
+      <svg viewBox="0 0 840 148" role="img" aria-label="Three-stage research program: Trustworthy Data and Evaluation, Generative Vision and World Models, and 3D Digital Twins and Clinical XR">
         <defs>
           <marker id="stage-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
             <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"></path>
@@ -57,55 +57,48 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
         </defs>
 
         <!-- Stage 1 -->
-        <rect x="4" y="8" width="258" height="146" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.2"></rect>
-        <text x="18" y="34" font-size="12.5" font-weight="700" fill="#0f172a">1. World Models &amp; Imaging</text>
-        <line x1="18" y1="45" x2="248" y2="45" stroke="#99f6e4" stroke-width="1"></line>
-        <text x="18" y="68" font-size="10.6" fill="#0f172a">V-JEPA 2.1 physics (24,769 videos, 85 gen.)</text>
-        <text x="18" y="96" font-size="10.6" fill="#0f172a">187M 3D Temporal Vol-JEPA (4x H200)</text>
-        <text x="18" y="124" font-size="10.6" fill="#0f172a">sFID 3.5x (BCB 23) &amp; Virtual H&amp;E (ISBI 25)</text>
+        <rect x="4" y="6" width="258" height="136" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"></rect>
+        <text x="18" y="30" font-size="12.3" font-weight="700" fill="#0f172a">1. Trustworthy Data &amp; Evaluation</text>
+        <line x1="18" y1="41" x2="248" y2="41" stroke="#bfdbfe" stroke-width="1"></line>
+        <text x="18" y="63" font-size="10.5" fill="#0f172a">22-hospital OMOP validation (BHI 24, 25)</text>
+        <text x="18" y="89" font-size="10.5" fill="#0f172a">Cross-standard AI retrieval (BHI 26)</text>
+        <text x="18" y="115" font-size="10.5" fill="#0f172a">Ongoing: EHR concordance &amp; calibration</text>
 
         <!-- Arrow 1 -> 2 -->
-        <line x1="266" y1="81" x2="286" y2="81" stroke="#334155" stroke-width="1.6" marker-end="url(#stage-arrow)"></line>
+        <line x1="266" y1="74" x2="286" y2="74" stroke="#334155" stroke-width="1.6" marker-end="url(#stage-arrow)"></line>
 
         <!-- Stage 2 -->
-        <rect x="291" y="8" width="258" height="146" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"></rect>
-        <text x="305" y="34" font-size="12.5" font-weight="700" fill="#0f172a">2. Calibration &amp; Clinical Data</text>
-        <line x1="305" y1="45" x2="535" y2="45" stroke="#bfdbfe" stroke-width="1"></line>
-        <text x="305" y="68" font-size="10.6" fill="#0f172a">QAC data-quality-aware calibration</text>
-        <text x="305" y="96" font-size="10.6" fill="#0f172a">22-hospital DQD (750M pts, 1,798 checks)</text>
-        <text x="305" y="124" font-size="10.6" fill="#0f172a">600K+ agent traces across 5 EHR standards</text>
+        <rect x="291" y="6" width="258" height="136" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.2"></rect>
+        <text x="305" y="30" font-size="12.3" font-weight="700" fill="#0f172a">2. Generative Vision &amp; World Models</text>
+        <line x1="305" y1="41" x2="535" y2="41" stroke="#99f6e4" stroke-width="1"></line>
+        <text x="305" y="63" font-size="10.5" fill="#0f172a">Dataset cartography &amp; diffusion (BCB 23)</text>
+        <text x="305" y="89" font-size="10.5" fill="#0f172a">58-marker mIF to virtual H&amp;E (ISBI 25)</text>
+        <text x="305" y="115" font-size="10.5" fill="#0f172a">Ongoing: causal/AR video world models</text>
 
         <!-- Arrow 2 -> 3 -->
-        <line x1="553" y1="81" x2="573" y2="81" stroke="#334155" stroke-width="1.6" marker-end="url(#stage-arrow)"></line>
+        <line x1="553" y1="74" x2="573" y2="74" stroke="#334155" stroke-width="1.6" marker-end="url(#stage-arrow)"></line>
 
         <!-- Stage 3 -->
-        <rect x="578" y="8" width="258" height="146" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"></rect>
-        <text x="592" y="34" font-size="12.5" font-weight="700" fill="#0f172a">3. 3D/XR Digital Twins</text>
-        <line x1="592" y1="45" x2="822" y2="45" stroke="#fde68a" stroke-width="1"></line>
-        <text x="592" y="68" font-size="10.6" fill="#0f172a">Spine Metaverse (Pulse 26) &amp; EXR (ICIR 25)</text>
-        <text x="592" y="96" font-size="10.6" fill="#0f172a">Speech-to-Mesh &amp; Brain DT (ICIR 24-25)</text>
-        <text x="592" y="124" font-size="10.6" fill="#0f172a">IDTVR &amp; BRIDGE (2x ICIR Best Paper)</text>
+        <rect x="578" y="6" width="258" height="136" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"></rect>
+        <text x="592" y="30" font-size="12.3" font-weight="700" fill="#0f172a">3. 3D Digital Twins &amp; Clinical XR</text>
+        <line x1="592" y1="41" x2="822" y2="41" stroke="#fde68a" stroke-width="1"></line>
+        <text x="592" y="63" font-size="10.5" fill="#0f172a">Spine Metaverse (Pulse 26) &amp; EXR (ICIR 25)</text>
+        <text x="592" y="89" font-size="10.5" fill="#0f172a">Speech-to-Mesh &amp; Brain DT (ICIR 24, 25)</text>
+        <text x="592" y="115" font-size="10.5" fill="#0f172a">IDTVR &amp; BRIDGE (2x ICIR Best Paper)</text>
       </svg>
     </div>
 
     <div class="direction-list">
       <div class="direction-item">
-        <p><strong>Self-Supervised Video &amp; 3D World Models.</strong> In <em>Realistic Is Not Real</em> (1st author, under review), I benchmarked frozen V-JEPA 2.1 across 24,769 videos and 85 generators under same-autoencoder controls: a pixel detector falls from 0.86 to 0.61 AUROC and standard V-JEPA probes fall from 0.81 to 0.56, whereas pixel-matched V-JEPA 2.1 holds 0.67 to 0.69 AUROC (vs. 0.50 chance) and a physics probe flags unseen-generator violations at 0.64 AUROC (while full multi-GPU H200 ViT-G fine-tuning at 0.777 underperforms frozen features). Alongside 100+ H200/H100 SLURM runs on causal V-JEPA, I pretrained a 187M-parameter 3D Temporal Vol-JEPA on longitudinal brain MRI across 4x H200 GPUs with a 2,828-line MRI preprocessing and QC package verified by 97 unit tests.</p>
+        <p><strong>Trustworthy Data &amp; Evaluation.</strong> Multi-hospital OMOP and FHIR validation across 22 Shriners Children's hospitals on Microsoft Fabric, format-impact evaluation across clinical data standards, and ongoing work on cross-source EHR concordance and data-quality-aware uncertainty calibration.</p>
       </div>
       <div class="direction-item">
-        <p><strong>Generative Medical Imaging &amp; Dataset Cartography.</strong> In <em>Choice Over Effort</em> (ACM BCB 2023, co-first author), we applied training-dynamics dataset cartography to whole-slide pathology augmentation and showed diffusion synthesis improves sFID by 3.5x over GANs (337.7 to 97.6). In <em>Virtual H&amp;E</em> (IEEE ISBI 2025, co-first author), we built a 58-marker multiplexed immunofluorescence (mIF) to virtual H&amp;E U-Net that cuts training time by 44% relative to a GAN.</p>
+        <p><strong>Generative Vision &amp; World Models.</strong> Training-dynamics dataset cartography for diffusion synthesis, cross-modality virtual pathology staining, and ongoing research developing causal and autoregressive video world models (extending V-JEPA) for video understanding and embodied agents.</p>
       </div>
       <div class="direction-item">
-        <p><strong>Data-Aware Calibration &amp; Multi-Hospital Clinical AI Infrastructure.</strong> Across the 22-hospital Shriners Children's research data warehouse (IEEE BHI 2025, BHI 2024, and EMBC 2022; all 1st author), I ported 1,798 OHDSI Data Quality Dashboard SQL checks from R and Java to Python on Microsoft Fabric across up to 750M patient records (raising OMOP CDM v5.4 pass rates from 84.78% to 88.88% and conformance from 80.73% to 88.09%) and co-wrote a funded 3-year $500K+ grant. Building on that data foundation, I developed <em>QAC</em> (1st author, under review) for sample-level data-quality-aware post-hoc calibration (lowest Brier score on 3 of 5 datasets across 9 calibrators) and led the IEEE BHI 2026 Cross-Standard Clinical Agentic AI Benchmark spanning 600K+ agent traces across 5 clinical data standards over 10,000 MIMIC-IV patients.</p>
-      </div>
-      <div class="direction-item">
-        <p><strong>3D/XR Biomedical Digital Twins.</strong> Led the Spine Metaverse feature article (IEEE Pulse 2026, 1st author) and co-first authored four IEEE ICIR systems: <em>EXR</em> (IEEE ICIR 2025), a Meta Quest 3 system paper integrating structured FHIR patient records with an existing 3D spine CT segmentation workflow; <em>Generative Speech-to-Mesh</em> (IEEE ICIR 2025); <em>Brain Digital Twin</em> (IEEE ICIR 2024, eLORETA in XR); and <em>IDTVR</em> (IEEE ICIR 2022 Best Paper Award, ESP32 sensor telemetry over Azure IoT Hub with cloud ML and 1:1 photogrammetry in Unity VR).</p>
+        <p><strong>3D Digital Twins &amp; Clinical XR.</strong> Interactive clinical and IoT digital twins linking real-time sensor streams, structured FHIR patient records, and open-source 2D-to-3D mesh pipelines with virtual and mixed reality.</p>
       </div>
     </div>
-
-    <p class="ongoing-note">
-      <strong>Ongoing 2026-2027 trajectory:</strong> developing causal and autoregressive video world models (extending V-JEPA), with applications to video understanding and embodied agents across 100+ NVIDIA H200/H100 SLURM jobs, alongside 3D longitudinal MRI world modeling and data-quality-aware uncertainty calibration.
-    </p>
   </div>
 </section>
 
@@ -113,55 +106,11 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
   <div class="container">
     <h2 class="section-title">Selected Publications</h2>
     <p class="section-lead">
-      Click any figure to inspect it at full resolution. First and co-first author works appear first, followed by selected co-authored highlights.
+      Click any figure to zoom. First and co-first author works appear first, followed by selected co-authored highlights.
     </p>
 
     <h3 class="sub-section-title">First &amp; Co-First Author Highlights</h3>
     <div class="selected-pub-list">
-
-      <article class="selected-pub-row">
-        <div class="pub-thumb">
-          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/cvpr2027_worldmodel.webp' | relative_url }}" data-zoom-cap="Realistic Is Not Real: benchmarking frozen V-JEPA 2.1 physical dynamics versus autoencoder pixel traces across 24,769 videos and 85 generators." aria-label="Zoom figure: Realistic Is Not Real">
-            <img src="{{ '/assets/img/papers/cvpr2027_worldmodel.webp' | relative_url }}" alt="Overview figure for Realistic Is Not Real generated-video world model benchmark" loading="lazy">
-          </button>
-        </div>
-        <div class="pub-body">
-          <div class="pub-row-title">Realistic Is Not Real: From Pixels to Physics in Generated-Video Detection with a World Model</div>
-          <div class="pub-row-authors"><strong>Marteau BL</strong>, et al.</div>
-          <div class="pub-row-venue">
-            <span>Under review</span>
-            <span class="tag tag-lead">1st Author</span>
-          </div>
-          <p class="pub-row-takeaway">
-            Across 24,769 videos and 85 generators, same-autoencoder controls drop a pixel detector from 0.86 to 0.61 AUROC and standard V-JEPA probes from 0.81 to 0.56, while pixel-matched V-JEPA 2.1 holds 0.67 to 0.69 AUROC (vs. 0.50 chance) and a physics probe flags unseen-generator violations at 0.64 AUROC.
-          </p>
-          <div class="pub-row-links">
-            <span class="tag tag-muted">Under review</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="selected-pub-row">
-        <div class="pub-thumb">
-          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/qac_calibration.webp' | relative_url }}" data-zoom-cap="QAC: post-hoc uncertainty calibration conditioned on sample-level data quality signals across 5 datasets and 9 calibrators." aria-label="Zoom figure: QAC Data Quality-Aware Calibration">
-            <img src="{{ '/assets/img/papers/qac_calibration.webp' | relative_url }}" alt="Framework figure for QAC data quality-aware uncertainty calibration" loading="lazy">
-          </button>
-        </div>
-        <div class="pub-body">
-          <div class="pub-row-title">QAC: Data Quality-Aware Uncertainty Calibration for Trustworthy AI</div>
-          <div class="pub-row-authors"><strong>Marteau BL</strong>, et al.</div>
-          <div class="pub-row-venue">
-            <span>Under review</span>
-            <span class="tag tag-lead">1st Author</span>
-          </div>
-          <p class="pub-row-takeaway">
-            Post-hoc uncertainty calibration conditioned on sample-level data quality signals, achieving the lowest Brier score on 3 of 5 datasets across 9 calibrators without retraining the underlying predictor.
-          </p>
-          <div class="pub-row-links">
-            <span class="tag tag-muted">Under review</span>
-          </div>
-        </div>
-      </article>
 
       <article class="selected-pub-row">
         <div class="pub-thumb">
@@ -182,16 +131,15 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             600K+ agent traces over 857 questions and 10,000 MIMIC-IV patients across 5 clinical data standards (Raw EHR MIMIC-IV SQL, OMOP by Source SQL, OMOP by Standard Concept SQL, SQL-on-FHIR, and FHIR R4 REST) show data standards shift F1 by 0.44 to 0.60, far exceeding agentic scaffolding (+0.24 max).
           </p>
           <div class="pub-row-links">
-            <a class="inline-link-pill" href="{{ '/demos/clinical-agent-benchmark/' | relative_url }}">Interactive Benchmark &rarr;</a>
-            <a href="https://github.com/benoitmarteau/cross-standard-agentic-benchmark" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/benoitmarteau/cross-standard-agentic-benchmark" target="_blank" rel="noopener noreferrer">Code (GitHub)</a>
           </div>
         </div>
       </article>
 
       <article class="selected-pub-row">
         <div class="pub-thumb">
-          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/bhi2025_shriners.webp' | relative_url }}" data-zoom-cap="Shriners Children's 22-hospital OMOP CDM v5.4 data quality implementation study (1,798 Python-generated SQL checks on Microsoft Fabric across up to 750M records)." aria-label="Zoom figure: Shriners 22-Hospital Data Quality Framework">
+          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/bhi2025_shriners.webp' | relative_url }}" data-zoom-cap="Shriners Children's 22-hospital OMOP CDM v5.4 data quality implementation study (1,798 Python-generated SQL checks on Microsoft Fabric across up to 750M data points)." aria-label="Zoom figure: Shriners 22-Hospital Data Quality Framework">
             <img src="{{ '/assets/img/papers/bhi2025_shriners.webp' | relative_url }}" alt="Architecture figure for Shriners multi-hospital OMOP data quality implementation study" loading="lazy">
           </button>
         </div>
@@ -205,36 +153,12 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span class="tag tag-lead">1st Author</span>
           </div>
           <p class="pub-row-takeaway">
-            Adapted OHDSI DQD across 22 Shriners Children's hospitals (up to 750M patient records, 1,798 checks), porting SQL generation from R and Java to Python on Microsoft Fabric and tracking OMOP CDM v5.4 pass-rate improvements from 84.78% to 88.88% (conformance 80.73% to 88.09%).
+            Adapted OHDSI DQD across 22 Shriners Children's hospitals (up to 750M data points, 1,798 checks), porting SQL generation from R and Java to Python on Microsoft Fabric and tracking OMOP CDM v5.4 pass-rate improvements from 84.78% to 88.88% (conformance 80.73% to 88.09%).
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">IEEE BHI 2025</a>
             <a href="https://doi.org/10.1109/BHI62660.2024.10913573" target="_blank" rel="noopener noreferrer">IEEE BHI 2024 (1st)</a>
             <a href="https://doi.org/10.1109/EMBC48229.2022.9871865" target="_blank" rel="noopener noreferrer">IEEE EMBC 2022 (1st)</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="selected-pub-row">
-        <div class="pub-thumb">
-          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/isbi2025_virtualhe.webp' | relative_url }}" data-zoom-cap="Virtual H&amp;E staining generated from 58-marker multiplexed immunofluorescence imaging using a deep U-Net (IEEE ISBI 2025)." aria-label="Zoom figure: Virtual H&amp;E Staining from Multiplexed Immunofluorescence">
-            <img src="{{ '/assets/img/papers/isbi2025_virtualhe.webp' | relative_url }}" alt="Virtual H&amp;E generation from multiplexed immunofluorescence imaging figure from IEEE ISBI 2025" loading="lazy">
-          </button>
-        </div>
-        <div class="pub-body">
-          <div class="pub-row-title">
-            <a href="https://doi.org/10.1109/ISBI60581.2025.10981135" target="_blank" rel="noopener noreferrer">Synthetic H&amp;E Generation from Highly Multiplexed Immunofluorescence Imaging using Deep-Learning</a>
-          </div>
-          <div class="pub-row-authors">Patil OR*, <strong>Marteau BL*</strong>, Giuste FO, Wang MD</div>
-          <div class="pub-row-venue">
-            <span>IEEE 22nd Int. Symp. on Biomedical Imaging (ISBI), 2025</span>
-            <span class="tag tag-lead">Co-1st Author</span>
-          </div>
-          <p class="pub-row-takeaway">
-            Translates 58-marker multiplexed immunofluorescence (mIF) tissue images into virtual H&amp;E pathology stains via a U-Net architecture, reducing training time by 44% compared to a GAN baseline.
-          </p>
-          <div class="pub-row-links">
-            <a href="https://doi.org/10.1109/ISBI60581.2025.10981135" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
         </div>
       </article>
@@ -266,6 +190,30 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
 
       <article class="selected-pub-row">
         <div class="pub-thumb">
+          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/isbi2025_virtualhe.webp' | relative_url }}" data-zoom-cap="Virtual H&amp;E staining generated from 58-marker multiplexed immunofluorescence imaging using a deep U-Net (IEEE ISBI 2025)." aria-label="Zoom figure: Virtual H&amp;E Staining from Multiplexed Immunofluorescence">
+            <img src="{{ '/assets/img/papers/isbi2025_virtualhe.webp' | relative_url }}" alt="Virtual H&amp;E generation from multiplexed immunofluorescence imaging figure from IEEE ISBI 2025" loading="lazy">
+          </button>
+        </div>
+        <div class="pub-body">
+          <div class="pub-row-title">
+            <a href="https://doi.org/10.1109/ISBI60581.2025.10981135" target="_blank" rel="noopener noreferrer">Synthetic H&amp;E Generation from Highly Multiplexed Immunofluorescence Imaging using Deep-Learning</a>
+          </div>
+          <div class="pub-row-authors">Patil OR*, <strong>Marteau BL*</strong>, Giuste FO, Wang MD</div>
+          <div class="pub-row-venue">
+            <span>IEEE 22nd Int. Symp. on Biomedical Imaging (ISBI), 2025</span>
+            <span class="tag tag-lead">Co-1st Author</span>
+          </div>
+          <p class="pub-row-takeaway">
+            Translates 58-marker multiplexed immunofluorescence (mIF) tissue images into virtual H&amp;E pathology stains via a U-Net architecture, reducing training time by 44% compared to a GAN baseline.
+          </p>
+          <div class="pub-row-links">
+            <a href="https://doi.org/10.1109/ISBI60581.2025.10981135" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="selected-pub-row">
+        <div class="pub-thumb">
           <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2025_exr.webp' | relative_url }}" data-zoom-cap="EXR: Meta Quest 3 immersive clinical EHR visualization integrating FHIR records with an existing 3D spine CT segmentation workflow." aria-label="Zoom figure: EXR Extended Reality for Spine Surgery">
             <img src="{{ '/assets/img/papers/icir2025_exr.webp' | relative_url }}" alt="Meta Quest 3 clinical EHR and 3D spine visualization figure from EXR" loading="lazy">
           </button>
@@ -280,13 +228,60 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span class="tag tag-lead">Co-1st Author</span>
           </div>
           <p class="pub-row-takeaway">
-            Immersive clinical system paper on Meta Quest 3 integrating structured FHIR patient records with an existing 3D spine CT segmentation workflow for interactive surgical visualization.
+            Immersive Meta Quest 3 clinical system integrating structured FHIR patient records with an existing 3D spine CT segmentation workflow, extended with our open-source 2D-to-3D extraction pipeline (<code>sam3-sam3d-pipeline</code>).
           </p>
           <div class="pub-row-links">
-            <a href="https://doi.org/10.1109/ICIR68135.2025.11361561" target="_blank" rel="noopener noreferrer">EXR (ICIR 2025)</a>
+            <a href="https://doi.org/10.1109/ICIR68135.2025.11361561" target="_blank" rel="noopener noreferrer">Paper (IEEE ICIR 2025)</a>
+            <a href="https://github.com/benoitmarteau/sam3-sam3d-pipeline" target="_blank" rel="noopener noreferrer">2D-to-3D Pipeline (GitHub)</a>
             <a href="https://doi.org/10.1109/MPULS.2026.3716805" target="_blank" rel="noopener noreferrer">IEEE Pulse 2026 Spine Metaverse (1st)</a>
-            <a href="https://doi.org/10.1109/ICIR68135.2025.11361600" target="_blank" rel="noopener noreferrer">Speech-to-Mesh (Co-1st)</a>
-            <a href="https://doi.org/10.1109/ICIR64558.2024.10976965" target="_blank" rel="noopener noreferrer">Brain Digital Twin (Co-1st)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="selected-pub-row">
+        <div class="pub-thumb">
+          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2025_speech2mesh.webp' | relative_url }}" data-zoom-cap="Generative Speech-to-Mesh AI Pipeline (IEEE ICIR 2025): voice-driven 3D mesh generation integrated into a Meta Quest 3 VR rehabilitation environment." aria-label="Zoom figure: Generative Speech-to-Mesh AI Pipeline">
+            <img src="{{ '/assets/img/papers/icir2025_speech2mesh.webp' | relative_url }}" alt="Generative speech-to-mesh pipeline figure from IEEE ICIR 2025" loading="lazy">
+          </button>
+        </div>
+        <div class="pub-body">
+          <div class="pub-row-title">
+            <a href="https://doi.org/10.1109/ICIR68135.2025.11361600" target="_blank" rel="noopener noreferrer">Generative Speech-to-Mesh AI Pipeline for Personalized VR Experience</a>
+          </div>
+          <div class="pub-row-authors">Tan SQY*, <strong>Marteau BL*</strong>, Chouhan NS, Yuan Y, Hornback A, Zhong Y, Donahue S, Chafetz R, Wang MD</div>
+          <div class="pub-row-venue">
+            <span>IEEE 4th Int. Conf. on Intelligent Reality (ICIR), 2025</span>
+            <span class="tag tag-lead">Co-1st Author</span>
+          </div>
+          <p class="pub-row-takeaway">
+            End-to-end voice-driven 3D object generation pipeline integrating speech recognition, image synthesis, and image-to-3D mesh reconstruction into a personalized Meta Quest 3 VR rehabilitation environment.
+          </p>
+          <div class="pub-row-links">
+            <a href="https://doi.org/10.1109/ICIR68135.2025.11361600" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="selected-pub-row">
+        <div class="pub-thumb">
+          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2024_braindt.webp' | relative_url }}" data-zoom-cap="Brain Digital Twin (IEEE ICIR 2024): cloud-to-XR architecture combining MRI reconstruction, eLORETA EEG source localization, and interactive 3D visualization." aria-label="Zoom figure: Brain Digital Twin">
+            <img src="{{ '/assets/img/papers/icir2024_braindt.webp' | relative_url }}" alt="System architecture figure for Brain Digital Twin in Extended Reality from IEEE ICIR 2024" loading="lazy">
+          </button>
+        </div>
+        <div class="pub-body">
+          <div class="pub-row-title">
+            <a href="https://doi.org/10.1109/ICIR64558.2024.10976965" target="_blank" rel="noopener noreferrer">Brain Digital Twin Combining Artificial Intelligence and Extended Reality</a>
+          </div>
+          <div class="pub-row-authors"><strong>Marteau BL*</strong>, Vashista S*, Chen M, Geng W, Hornback A, Nnamdi MC, Tan SQY, Zhong Y, Okada N, Acerbo E, Dickey AS, Drane DL, Wang MD</div>
+          <div class="pub-row-venue">
+            <span>IEEE 3rd Int. Conf. on Intelligent Reality (ICIR), 2024</span>
+            <span class="tag tag-lead">Co-1st Author</span>
+          </div>
+          <p class="pub-row-takeaway">
+            Multimodal neurology digital twin combining MRI reconstruction and eLORETA EEG source localization inside an interactive 3D extended reality scene built with Emory clinical collaborators.
+          </p>
+          <div class="pub-row-links">
+            <a href="https://doi.org/10.1109/ICIR64558.2024.10976965" target="_blank" rel="noopener noreferrer">Paper</a>
           </div>
         </div>
       </article>
@@ -395,37 +390,6 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
       </article>
 
     </div>
-
-    <p class="coauthor-more-note">
-      Additional 2026 co-authored papers include <a href="https://doi.org/10.18653/2026.emnlp-main.2393" target="_blank" rel="noopener noreferrer">PROVENA-MED</a> (EMNLP 2026, 3rd author), <a href="https://doi.org/10.18653/2026.aacl-long.224" target="_blank" rel="noopener noreferrer">The Bias Is in the Generator</a> (IJCNLP-AACL 2026, 2nd author), and <a href="https://doi.org/10.18653/2026.aacl-long.43" target="_blank" rel="noopener noreferrer">EvidenceRL</a> (IJCNLP-AACL 2026, 3rd author).
-    </p>
-  </div>
-</section>
-
-<section id="benchmark" class="section">
-  <div class="container">
-    <h2 class="section-title">Interactive Benchmark &amp; Open Source</h2>
-    <div class="benchmark-feature">
-      <div class="benchmark-feature-head">
-        <h3 class="benchmark-feature-title">Cross-Standard Clinical Agentic AI Benchmark (IEEE BHI 2026)</h3>
-        <span class="tag tag-lead">1st Author &middot; Open Source</span>
-      </div>
-      <p class="benchmark-feature-desc">
-        Interactive explorer for our 10,000-patient MIMIC-IV benchmark evaluating clinical agentic retrieval across 5 healthcare data standards (<strong>Raw EHR MIMIC-IV SQL</strong>, <strong>OMOP by Source SQL</strong>, <strong>OMOP by Standard Concept SQL</strong>, <strong>SQL-on-FHIR</strong>, and <strong>FHIR R4 REST</strong>), 3 open-weights LLMs, and 12 uniform prompt and retrieval configurations spanning 600K+ agent traces. Inspect patient-clustered 95% confidence intervals, the full 12-row configuration matrix, failure anatomy across difficulty levels and clinical domains, and side-by-side query translations.
-      </p>
-      <div class="benchmark-feature-stats">
-        <span class="tag tag-muted">10,000 MIMIC-IV Patients</span>
-        <span class="tag tag-muted">5 Clinical Data Standards</span>
-        <span class="tag tag-muted">3 Open-Weights LLMs</span>
-        <span class="tag tag-muted">12 Uniform Configs</span>
-        <span class="tag tag-muted">600K+ Agent Traces</span>
-      </div>
-      <div class="benchmark-feature-links">
-        <a class="inline-link-pill" href="{{ '/demos/clinical-agent-benchmark/' | relative_url }}">Launch Interactive Benchmark &rarr;</a>
-        <a href="https://github.com/benoitmarteau/cross-standard-agentic-benchmark" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-        <a href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener noreferrer">Paper (OpenReview)</a>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -433,7 +397,7 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
   <div class="container">
     <h2 class="section-title">Full Publication List (50 Verified Works)</h2>
     <p class="section-lead">
-      Verified against official publisher portals and PubMed in NLM format (<strong>11 first or co-first</strong>, <strong>2 Best Paper Awards</strong>, <strong>8 journals</strong>, <strong>235+ citations</strong>). <code>*</code> marks verified equal contribution; two first-author manuscripts under review appear in Selected Publications above.
+      Verified against official publisher portals and PubMed in NLM format (<strong>11 first or co-first</strong>, <strong>2 Best Paper Awards</strong>, <strong>8 journals</strong>, <strong>235+ citations</strong>). <code>*</code> marks equal contribution.
     </p>
 
     <div class="pub-controls-inline" aria-label="Filter publications">
