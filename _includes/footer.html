@@ -1,5 +1,18 @@
 <footer class="site-footer">
-  <div class="container">
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+  <div class="container footer-inner">
+    <div class="footer-meta">
+      <strong>{{ site.title }}</strong> &middot; Bio-MIBLab, School of Electrical &amp; Computer Engineering, Georgia Institute of Technology
+    </div>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=zZOwNpAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a href="https://github.com/benoitmarteau" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/benoit-marteau/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:bmarteau3@gatech.edu">Email</a>
+      <a href="{{ '/assets/Benoit_Marteau_Resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+      <a href="{{ '/assets/Benoit_Marteau_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV PDF</a>
+    </div>
+    <div class="footer-copy">
+      &copy; {{ site.time | date: "%Y" }} {{ site.title }}. Last updated December 2026.
+    </div>
   </div>
 </footer>

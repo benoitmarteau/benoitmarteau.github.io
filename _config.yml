@@ -1,19 +1,17 @@
 title: "Benoit L. Marteau"
-description: "Last-year Ph.D. student in ECE at Georgia Tech, working at the intersection of Biomedical AI, XR, and Trustworthy AI & Data."
-baseurl: ""        # For user site like username.github.io, leave blank
-url: ""            # You can set this later to "https://<username>.github.io"
+description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia Tech. Researching trustworthy clinical data and AI, reliable multimodal and agentic systems, video world models, and clinical XR digital twins."
+baseurl: ""
+url: "https://benoitmarteau.github.io"
 
-# Markdown configuration
 markdown: kramdown
 kramdown:
   input: GFM
 
-# Build settings
 permalink: pretty
 
-# Social links are loaded from _data/social.yml
-# Publications are loaded from _data/publications.yml
+exclude:
+  - README.md
 
-# You can add custom variables here later if needed, e.g.:
 author:
   name: "Benoit L. Marteau"
+  email: "bmarteau3@gatech.edu"

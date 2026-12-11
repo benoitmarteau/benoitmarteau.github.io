@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <title>{{ page.title | default: site.title }}</title>
@@ -7,25 +7,72 @@
   {% if site.description %}
   <meta name="description" content="{{ site.description }}">
   {% endif %}
+  <meta name="theme-color" content="#1e3a8a">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace:'index.html','' }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
 
-  <!-- Font: simple system stack; you can customize in CSS -->
+  <!-- Open Graph / Social Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | default: site.title }} | Georgia Tech ECE Ph.D. Candidate">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace:'index.html','' }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title | default: site.title }}">
+  <meta name="twitter:description" content="{{ site.description }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/img/og-card.png">
 
-  <!-- Font Awesome (icons via CDN) -->
-  <!-- Uses classic 4.7 CDN which is simple & free -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
 
-  <!-- Main stylesheet -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Benoit L. Marteau",
+    "url": "https://benoitmarteau.github.io/",
+    "image": "https://benoitmarteau.github.io/assets/img/profile.jpg",
+    "jobTitle": "Ph.D. Candidate in Electrical and Computer Engineering",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Georgia Institute of Technology"
+    },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=zZOwNpAAAAAJ&hl=en",
+      "https://github.com/benoitmarteau",
+      "https://www.linkedin.com/in/benoit-marteau/"
+    ]
+  }
+  </script>
+
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     {% include nav.html %}
   </header>
 
-  <main>
+  <main id="main-content">
     {{ content }}
   </main>
 
   {% include footer.html %}
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

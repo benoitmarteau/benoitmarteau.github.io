@@ -1,21 +1,15 @@
-- name: "LinkedIn"
-  icon: "fa fa-linkedin"
-  url: "https://www.linkedin.com/in/benoit-marteau/"
+- name: "Google Scholar"
+  key: "scholar"
+  url: "https://scholar.google.com/citations?user=zZOwNpAAAAAJ&hl=en"
 
 - name: "GitHub"
-  icon: "fa fa-github"
+  key: "github"
   url: "https://github.com/benoitmarteau"
 
-# Example additional links (uncomment & edit as needed):
-
-- name: "Google Scholar"
-  icon: "fa fa-graduation-cap"
-  url: "https://scholar.google.com/citations?user=zZOwNpAAAAAJ&hl=en&oi=ao"
+- name: "LinkedIn"
+  key: "linkedin"
+  url: "https://www.linkedin.com/in/benoit-marteau/"
 
 - name: "Email"
-  icon: "fa fa-envelope"
+  key: "email"
   url: "mailto:bmarteau3@gatech.edu"
-
-# - name: "X (Twitter)"
-#   icon: "fa fa-twitter"
-#   url: "https://x.com/your-handle"
