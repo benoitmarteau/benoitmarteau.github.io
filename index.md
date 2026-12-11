@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Benoit L. Marteau"
-description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia Tech researching trustworthy clinical data and model evaluation, generative medical imaging, video world models, and 3D/XR digital twins."
+description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Tech researching self-supervised video world models, generative biomedical imaging, data-aware AI reliability and calibration, and 3D/XR digital twins."
 ---
 
 <section id="about" class="bio-section">
@@ -9,12 +9,12 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
     <div class="bio-header">
       <div class="bio-text">
         <h1 class="bio-name">Benoit L. Marteau</h1>
-        <p class="bio-affil">Ph.D. Candidate, ECE &middot; Georgia Tech (Expected 2027)</p>
+        <p class="bio-affil">Ph.D. Student, ECE &middot; Georgia Tech (Expected 2027)</p>
         <p>
-          I study what it takes for AI systems to hold up in real clinical settings, from multi-hospital data harmonization and evidence-grounded evaluation to generative medical imaging and interactive 3D digital twins. I am a Ph.D. candidate at Georgia Tech advised by <a href="https://miblab.bme.gatech.edu/" target="_blank" rel="noopener noreferrer">May D. Wang</a>.
+          I study AI reliability beyond surface benchmarks: probing physical dynamics versus shortcut features in self-supervised video world models, diagnosing training data and cross-source consistency across generative imaging and multi-hospital health records, calibrating uncertainty from data-quality signals, and building interactive 3D digital twins.
         </p>
         <p>
-          Currently, I am developing causal and autoregressive video world models (extending V-JEPA) for video understanding and embodied agents. Previously, I earned dual engineering degrees from Georgia Tech and Arts et M&eacute;tiers ParisTech, and worked on industrial IoT anomaly detection at Cisco Systems in France.
+          I am an ECE Ph.D. student at Georgia Tech advised by <a href="https://miblab.bme.gatech.edu/" target="_blank" rel="noopener noreferrer">May D. Wang</a>. Previously, I earned dual engineering degrees from Georgia Tech and Arts et M&eacute;tiers ParisTech, and worked on industrial IoT anomaly detection with interpretable ML at Cisco Systems in France.
         </p>
         <div class="bio-links">
           <a href="mailto:bmarteau3@gatech.edu">Email</a>
@@ -65,7 +65,6 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
           </p>
           <div class="pub-row-links">
             <a href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener noreferrer">Paper</a>
-            <a href="https://github.com/benoitmarteau/cross-standard-agentic-benchmark" target="_blank" rel="noopener noreferrer">Code</a>
           </div>
         </div>
       </article>
@@ -411,11 +410,11 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
         <ul class="cv-list">
           <li class="cv-item">
             <div class="cv-head">
-              <strong>Ph.D. Candidate, ECE</strong>
+              <strong>Ph.D. Student, ECE</strong>
               <span class="cv-date">2022 to Expected 2027</span>
             </div>
             <div class="cv-org">Georgia Institute of Technology &middot; Bio-MIBLab (May D. Wang)</div>
-            <p class="cv-desc">Graduate Research Assistant and Lab Manager (volunteer from Fall 2021). Manage the NVIDIA H200/H100 SLURM cluster, container workflows, and Azure cloud for a 50-person lab, and mentor 20+ students.</p>
+            <p class="cv-desc">Graduate Research Assistant and Lab Manager (volunteer from Fall 2021). Manage the SLURM GPU cluster (H200/H100), Apptainer/Docker workflows, and Azure cloud for a 50-person lab, and mentor 20+ researchers.</p>
           </li>
           <li class="cv-item">
             <div class="cv-head">
