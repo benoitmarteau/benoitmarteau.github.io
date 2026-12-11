@@ -14,6 +14,10 @@
     toastTimer = setTimeout(function () { el.classList.remove('is-visible'); }, 2200);
   }
 
+  /* ========================================================================
+     Publications Filter, Search, and BibTeX Copy (Home Page)
+     ======================================================================== */
+
   var activeFilter = 'all';
   var searchQuery = '';
 
@@ -124,4 +128,83 @@
   });
 
   filterPubs();
+
+  /* ========================================================================
+     Shared Click-to-Zoom Figure Lightbox (#fig-lightbox)
+     ======================================================================== */
+
+  var lightbox = $('#fig-lightbox');
+  var lbImg = $('#fig-lightbox-img');
+  var lbCap = $('#fig-lightbox-cap');
+  var lbClose = lightbox ? $('.fig-lightbox-close', lightbox) : null;
+  var lastTrigger = null;
+  var prevBodyOverflow = '';
+
+  function openLightbox(trigger) {
+    if (!lightbox || !lbImg || !trigger) return;
+    var src = trigger.getAttribute('data-zoom-src');
+    if (!src) return;
+    var cap = trigger.getAttribute('data-zoom-cap') || '';
+    var innerImg = trigger.querySelector('img');
+    var alt = (innerImg && innerImg.getAttribute('alt')) || cap || 'Zoomed figure preview';
+
+    lastTrigger = trigger;
+    lbImg.src = src;
+    lbImg.alt = alt;
+    if (lbCap) {
+      lbCap.textContent = cap;
+      lbCap.hidden = !cap;
+    }
+
+    lightbox.hidden = false;
+    prevBodyOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    document.body.classList.add('lightbox-open');
+
+    if (lbClose && typeof lbClose.focus === 'function') {
+      lbClose.focus();
+    }
+  }
+
+  function closeLightbox() {
+    if (!lightbox || lightbox.hidden) return;
+    lightbox.hidden = true;
+    if (lbImg) {
+      lbImg.removeAttribute('src');
+      lbImg.alt = '';
+    }
+    document.body.style.overflow = prevBodyOverflow;
+    document.body.classList.remove('lightbox-open');
+
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus();
+    }
+    lastTrigger = null;
+  }
+
+  if (lightbox) {
+    document.addEventListener('click', function (event) {
+      var target = event.target;
+      if (!target || typeof target.closest !== 'function') return;
+
+      var zoomTrigger = target.closest('[data-zoom-src]');
+      if (zoomTrigger) {
+        event.preventDefault();
+        openLightbox(zoomTrigger);
+        return;
+      }
+
+      if (!lightbox.hidden && target.closest('[data-lightbox-close]')) {
+        event.preventDefault();
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && !lightbox.hidden) {
+        event.preventDefault();
+        closeLightbox();
+      }
+    });
+  }
 })();
