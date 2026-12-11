@@ -85,10 +85,12 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE EMBS Int. Conf. on Biomedical and Health Informatics (BHI), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Ports 1,798 OHDSI Data Quality Dashboard checks to Python on Microsoft Fabric across 22 Shriners hospitals, lifting OMOP CDM v5.4 pass rates from 84.78% to 88.88% (building on our earlier <a href="https://doi.org/10.1109/BHI62660.2024.10913573" target="_blank" rel="noopener noreferrer">2024 DQD study</a> and <a href="https://doi.org/10.1109/EMBC48229.2022.9871865" target="_blank" rel="noopener noreferrer">2022 OMOP-on-FHIR pipeline</a>).
+            Ports 1,798 OHDSI Data Quality Dashboard checks to Python on Microsoft Fabric across 22 Shriners hospitals, lifting OMOP CDM v5.4 pass rates from 84.78% to 88.88%.
           </p>
           <div class="pub-row-links">
-            <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">IEEE BHI 2025</a>
+            <a href="https://doi.org/10.1109/BHI62660.2024.10913573" target="_blank" rel="noopener noreferrer">IEEE BHI 2024</a>
+            <a href="https://doi.org/10.1109/EMBC48229.2022.9871865" target="_blank" rel="noopener noreferrer">IEEE EMBC 2022</a>
           </div>
         </div>
       </article>
@@ -116,7 +118,8 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             Diagnoses augmented whole-slide pathology datasets using training-dynamics cartography, demonstrating that diffusion synthesis improves sFID 3.5x over GANs (337.7 to 97.6) while isolating informative synthetic samples.
           </p>
           <div class="pub-row-links">
-            <a href="https://doi.org/10.1145/3584371.3612980" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://doi.org/10.1145/3584371.3612980" target="_blank" rel="noopener noreferrer">ACM BCB 2023</a>
+            <a href="https://openreview.net/forum?id=q53lpM5KEg" target="_blank" rel="noopener noreferrer">NeurIPS 2023 Workshop</a>
           </div>
         </div>
       </article>
@@ -164,10 +167,11 @@ description: "Ph.D. Candidate in Electrical and Computer Engineering at Georgia 
             <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Connects structured FHIR patient records with 3D spine CT segmentation on Meta Quest 3, extended with an open-source 2D-to-3D extraction pipeline and featured in our <a href="https://doi.org/10.1109/MPULS.2026.3716805" target="_blank" rel="noopener noreferrer">2026 IEEE Pulse</a> article.
+            Connects structured FHIR patient records with 3D spine CT segmentation on Meta Quest 3, extended with an open-source 2D-to-3D extraction pipeline for surgical planning.
           </p>
           <div class="pub-row-links">
-            <a href="https://doi.org/10.1109/ICIR68135.2025.11361561" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://doi.org/10.1109/ICIR68135.2025.11361561" target="_blank" rel="noopener noreferrer">IEEE ICIR 2025</a>
+            <a href="https://doi.org/10.1109/MPULS.2026.3716805" target="_blank" rel="noopener noreferrer">IEEE Pulse 2026</a>
             <a href="https://github.com/benoitmarteau/sam3-sam3d-pipeline" target="_blank" rel="noopener noreferrer">2D-to-3D Code</a>
           </div>
         </div>
