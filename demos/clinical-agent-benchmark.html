@@ -1,0 +1,230 @@
+---
+layout: default
+title: "Cross-Standard Clinical Agentic AI Benchmark (IEEE BHI 2026) | Benoit L. Marteau"
+permalink: /demos/clinical-agent-benchmark/
+wide_layout: true
+extra_css: /assets/css/demos.css
+extra_js: /assets/js/demo-bhi2026.js
+---
+
+<div class="container-wide">
+  <header class="demo-page-header">
+    <a class="breadcrumb-link" href="{{ '/' | relative_url }}">&larr; Back to Research Homepage</a>
+    <h1>Cross-Standard Clinical Agentic AI Benchmark (IEEE BHI 2026)</h1>
+    <p class="demo-subtitle">
+      Holding the exact same 10,000 MIMIC-IV patients, 857 clinical questions, and scoring fixed while varying only the
+      healthcare data standard and access interface: Raw EHR SQL, OMOP by Source, OMOP by Standard Concept, SQL-on-FHIR,
+      and FHIR R4 REST.
+    </p>
+    <div class="demo-header-links">
+      <a class="inline-link-pill" href="https://github.com/benoitmarteau/cross-standard-agentic-benchmark" target="_blank" rel="noopener">GitHub Repository &rarr;</a>
+      <a class="inline-link-pill" href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener">OpenReview Paper &rarr;</a>
+    </div>
+    <div class="provenance-note">
+      <strong>Benchmark Provenance:</strong> Exact camera-ready IEEE BHI 2026 tables and cluster-bootstrap 95% confidence
+      intervals (58 cohort definitions; 647 set-answer questions; 454 code-defined subset; 600,520 vLLM traces across 10 open-weight LLMs).
+    </div>
+  </header>
+
+  <div class="demo-kpi-strip">
+    <div class="demo-kpi">
+      <div class="demo-kpi-val">857 Qs / 10,000 Pts</div>
+      <div class="demo-kpi-label">MIMIC-IV Cohort Testbed</div>
+      <div class="demo-kpi-sub">647 set-answer scored &middot; 454 code-defined subset</div>
+    </div>
+    <div class="demo-kpi">
+      <div class="demo-kpi-val">600,520 Traces</div>
+      <div class="demo-kpi-label">10 Open-Weight LLMs</div>
+      <div class="demo-kpi-sub">Evaluated via vLLM across 5 clinical standards</div>
+    </div>
+    <div class="demo-kpi">
+      <div class="demo-kpi-val">0.44 - 0.60 vs. &le;0.24</div>
+      <div class="demo-kpi-label">Standard Spread vs. Aid Gain</div>
+      <div class="demo-kpi-sub">Data standard shifts F1 more than agentic effort</div>
+    </div>
+    <div class="demo-kpi">
+      <div class="demo-kpi-val">+0.31 F1 Gap</div>
+      <div class="demo-kpi-label">SQL-on-FHIR vs. FHIR REST</div>
+      <div class="demo-kpi-sub">Best effort (0.46 vs. 0.15) &middot; +0.23 at baseline</div>
+    </div>
+  </div>
+
+  <figure class="demo-figure-card">
+    <img src="{{ '/assets/img/papers/bhi2026_overview_wide.webp' | relative_url }}" alt="IEEE BHI 2026 Cross-Standard Clinical Agentic AI Benchmark overview" loading="lazy">
+    <figcaption>
+      Experimental design of the Cross-Standard Clinical Agentic AI Benchmark: five query representations over the same
+      10,000 MIMIC-IV ICU patients isolate schema, vocabulary, and access-interface effects (IEEE BHI 2026, Fig. 1).
+    </figcaption>
+  </figure>
+
+  <div class="demo-tabs-bar" role="tablist" aria-label="IEEE BHI 2026 benchmark analysis modules">
+    <button type="button" class="demo-tab-btn is-active" role="tab" aria-selected="true" aria-controls="bhi-standards" data-bhi-tab="standards">
+      1. 5 Standards &times; Assistance &amp; Axis Isolation
+    </button>
+    <button type="button" class="demo-tab-btn" role="tab" aria-selected="false" aria-controls="bhi-failures" data-bhi-tab="failures">
+      2. Failure Modes &amp; Difficulty Collapse (L1 to L3)
+    </button>
+    <button type="button" class="demo-tab-btn" role="tab" aria-selected="false" aria-controls="bhi-queries" data-bhi-tab="queries">
+      3. Same-Question Query Translator (Table II)
+    </button>
+  </div>
+
+  <!-- TAB 1: 5 Query Standards x Assistance Level & Controlled Axis Isolation -->
+  <section id="bhi-standards" class="demo-panel is-active" role="tabpanel" aria-label="Five Query Standards and Controlled Axis Isolation">
+    <div class="demo-section">
+      <h2>Retrieval F1 Across Five Clinical Data Standards (Table I, Gemma 4 31B)</h2>
+      <p class="demo-section-lead">
+        Baseline uses one identical schema-only agent policy across all five standards (direct like-for-like comparison).
+        Best effort adds per-standard aids; Codes Provided supplies exact gold codes on the 454-question code-defined subset.
+      </p>
+
+      <div class="demo-toolbar">
+        <div class="demo-seg-group" role="group" aria-label="Select assistance mode to compare">
+          <button type="button" class="demo-seg-btn is-active" data-bhi-assist="all">All 3 Regimes</button>
+          <button type="button" class="demo-seg-btn" data-bhi-assist="baseline">Baseline (Schema Only)</button>
+          <button type="button" class="demo-seg-btn" data-bhi-assist="best">Per-Standard Best Effort</button>
+          <button type="button" class="demo-seg-btn" data-bhi-assist="codes">Codes Provided (454-Q Subset)</button>
+        </div>
+      </div>
+
+      <div id="bhi-standards-bars"></div>
+    </div>
+
+    <div class="demo-section">
+      <div class="demo-two-col">
+        <div class="demo-card">
+          <h3>Controlled Axis Isolator</h3>
+          <p class="demo-card-sub">
+            Paired standard comparisons hold two axes constant to isolate whether schema, vocabulary, or access interface
+            drives retrieval reliability.
+          </p>
+          <div class="demo-seg-group" role="group" aria-label="Select controlled axis" style="margin-bottom:0.85rem;">
+            <button type="button" class="demo-seg-btn is-active" data-bhi-axis="interface">Interface (+0.31)</button>
+            <button type="button" class="demo-seg-btn" data-bhi-axis="vocabulary">Vocabulary (+0.15)</button>
+            <button type="button" class="demo-seg-btn" data-bhi-axis="schema">Schema (Reverses)</button>
+          </div>
+          <div id="bhi-axis-detail"></div>
+        </div>
+
+        <div class="demo-card">
+          <h3>Cross-Model Replication (3 Open-Weight Models)</h3>
+          <p class="demo-card-sub">
+            FHIR over REST ranks lowest in every replicated model at baseline, and the full 5-standard ordering is
+            identical in all three models at best effort. Confidence intervals resample whole cohort definitions (n = 58).
+          </p>
+          <div id="bhi-replication-host"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <h2>10 Agentic Techniques Heatmap (Gemma 4 31B)</h2>
+      <p class="demo-section-lead">
+        Holding the toolchain identical across every standard yields a 0.44 to 0.60 F1 spread between best and worst standard,
+        whereas fixing any standard and adding the best uniform aid gains 0.02 to 0.21 F1 (at most 0.24 at per-standard best effort).
+      </p>
+      <div id="bhi-heatmap-host" class="demo-table-wrap"></div>
+    </div>
+  </section>
+
+  <!-- TAB 2: Clinical Failure Modes & Difficulty Collapse -->
+  <section id="bhi-failures" class="demo-panel" role="tabpanel" aria-label="Clinical Failure Modes and Difficulty Collapse">
+    <div class="demo-section">
+      <h2>Assistance Changes How FHIR Fails, Not Whether It Works</h2>
+      <p class="demo-section-lead">
+        Accuracy alone masks clinical risk. On FHIR over REST, adding agentic assistance cuts safe refusals from 72% to 41%
+        while driving silently incomplete cohorts to 32% and confident fabrications from 3.5% to 15%, leaving roughly half
+        of answers committed without abstaining and wrong.
+      </p>
+
+      <div class="demo-toolbar">
+        <div class="demo-seg-group" role="group" aria-label="Select FHIR failure distribution view">
+          <button type="button" class="demo-seg-btn is-active" data-bhi-fail="compare">Baseline vs. Best Effort</button>
+          <button type="button" class="demo-seg-btn" data-bhi-fail="baseline">Baseline Only (72% Safe Refusal)</button>
+          <button type="button" class="demo-seg-btn" data-bhi-fail="best">Best Effort Only (47% Silent/Fabricated)</button>
+        </div>
+      </div>
+
+      <div id="bhi-fhir-shift"></div>
+
+      <div class="failure-grid" style="margin-top: 1rem;">
+        <div class="failure-box">
+          <div class="query-pane-head" style="margin-bottom:0.45rem;">
+            <h4 style="margin:0;">FHIR REST: Confident Fabrication</h4>
+            <span class="delta-neg">83% action fail</span>
+          </div>
+          <p>
+            Overwhelmed by paginated REST bundles in client code (83% action failure vs. 23% on OMOP Concept),
+            mid-level extraction is answered by fabrication on <strong>25%</strong> of questions and Level 3 assembly is
+            abandoned on <strong>51%</strong>. Of <strong>15</strong> fabricated answers whose gold exceeded 500 rows,
+            <strong>14 returned 57 to 63 rows</strong> against true sizes of <strong>532 to 69,053</strong>.
+          </p>
+        </div>
+
+        <div class="failure-box">
+          <div class="query-pane-head" style="margin-bottom:0.45rem;">
+            <h4 style="margin:0;">OMOP Concept: Quiet Omission</h4>
+            <span class="delta-neu">0.53 P / 0.35 R</span>
+          </div>
+          <p>
+            SQL executes cleanly with zero error, but the agent selects one general concept without expanding its
+            <code>concept_ancestor</code> hierarchy. The returned cohort is real (precision <strong>0.53</strong>), yet
+            recall drops to <strong>0.35</strong>, silently omitting roughly <strong>2 in 3 eligible patients</strong>
+            with no warning signal.
+          </p>
+        </div>
+
+        <div class="failure-box">
+          <div class="query-pane-head" style="margin-bottom:0.45rem;">
+            <h4 style="margin:0;">Relational: Partial Cohorts</h4>
+            <span class="delta-pos">+0.21 def. gain</span>
+          </div>
+          <p>
+            Across relational standards, agents return partial cohorts on <strong>54% to 72%</strong> of questions.
+            On raw tables, <strong>73% to 87%</strong> of queries shortcut by matching disease names in description text.
+            Adding a short clinical definition lifts Raw SQL F1 by <strong>+0.21</strong> (closing <strong>45%</strong>
+            of the gap to oracle codes).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <div class="demo-two-col">
+        <div class="demo-card">
+          <h3>Difficulty Collapse Across Levels 1 to 3</h3>
+          <p class="demo-card-sub">
+            Single-criterion selection (Level 1) is the one task where FHIR REST leads every standard (0.83 F1), before
+            collapsing under multi-step extraction and cohort assembly while Raw EHR SQL stays steady.
+          </p>
+          <div id="bhi-difficulty-bars"></div>
+        </div>
+
+        <div class="demo-card">
+          <h3>Clinical Knowledge Recovers More Than Better Tooling</h3>
+          <p class="demo-card-sub">
+            Scoring the exact codes each committed query matched reveals high code precision (0.70 to 0.93) but low code
+            recall (0.20 to 0.56). On raw tables, 73% to 87% of queries take a description-text shortcut instead of listing codes.
+          </p>
+          <div id="bhi-recovery-host"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: Interactive Same-Question Query Translator -->
+  <section id="bhi-queries" class="demo-panel" role="tabpanel" aria-label="Interactive Same-Question Query Translator">
+    <div class="demo-section">
+      <h2>Same-Question Query Translator (IEEE BHI 2026 Table II Archetypes)</h2>
+      <p class="demo-section-lead">
+        Select any real benchmark question archetype from Table II to inspect how the exact same clinical question translates
+        across Raw EHR SQL, OMOP Concept + <code>concept_ancestor</code>, SQL-on-FHIR, and paginated FHIR R4 REST,
+        alongside where LLM agents break on each representation.
+      </p>
+
+      <div class="query-tabs" id="bhi-query-tabs" role="group" aria-label="Table II benchmark question archetypes"></div>
+      <div id="bhi-query-meta" class="provenance-note" style="margin:0 0 1rem;"></div>
+      <div id="bhi-query-grid" class="query-grid"></div>
+    </div>
+  </section>
+</div>

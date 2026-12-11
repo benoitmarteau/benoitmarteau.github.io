@@ -1,0 +1,204 @@
+---
+layout: default
+title: "Shriners Data Quality & Notes-vs-EHR Concordance Studio | Benoit L. Marteau"
+permalink: /demos/shriners-data-quality/
+wide_layout: true
+extra_css: /assets/css/demos.css
+extra_js: /assets/js/demo-shriners.js
+---
+
+<div class="container-wide">
+  <header class="demo-page-header">
+    <a class="breadcrumb-link" href="{{ '/' | relative_url }}">&larr; Back to Research Homepage</a>
+    <h1>Shriners Data Quality &amp; Notes-vs-EHR Concordance Studio</h1>
+    <p class="demo-subtitle">
+      Interactive research explorer combining published multi-hospital OHDSI DQD and METRIC audit findings
+      (IEEE BHI 2024 &amp; IEEE BHI 2025) with a faithful client-side port of the <code>aim2_compare</code>
+      clinician notes-versus-OMOP cohort concordance studio.
+    </p>
+    <div class="provenance-note">
+      <strong>Data Provenance:</strong> Published aggregate RDW metrics (22 Shriners Children's sites) +
+      interactive port of <code>aim2_compare</code> running on 100% synthetic Synthea records. Zero patient PHI.
+    </div>
+  </header>
+
+  <div class="demo-section">
+    <div class="demo-tabs-bar" role="tablist" aria-label="Shriners data quality and concordance modules">
+      <button type="button" class="demo-tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-dqd" data-shriners-tab="dqd">
+        1. Multi-Hospital OHDSI DQD &amp; METRIC Audit (IEEE BHI 2024 &amp; 2025)
+      </button>
+      <button type="button" class="demo-tab-btn" role="tab" aria-selected="false" aria-controls="panel-concordance" data-shriners-tab="concordance">
+        2. aim2_compare Notes-vs-OMOP Concordance Studio (Synthetic Synthea)
+      </button>
+    </div>
+
+    <!-- TAB 1: Multi-Hospital OHDSI DQD & METRIC Audit -->
+    <section id="panel-dqd" class="demo-panel is-active" role="tabpanel" aria-label="Multi-Hospital OHDSI DQD and METRIC Audit">
+      <div class="demo-kpi-strip" style="margin-top:0;">
+        <div class="demo-kpi">
+          <div class="demo-kpi-val">84.78% &rarr; 88.88%</div>
+          <div class="demo-kpi-label">OMOP v5.4 Pass Rate</div>
+          <div class="demo-kpi-sub">1,798 Python-ported checks on MS Fabric (BHI 2025)</div>
+        </div>
+        <div class="demo-kpi">
+          <div class="demo-kpi-val">80.73% &rarr; 88.09%</div>
+          <div class="demo-kpi-label">Conformance Gain</div>
+          <div class="demo-kpi-sub">+7.36 pts after RDW modernization to v5.4</div>
+        </div>
+        <div class="demo-kpi">
+          <div class="demo-kpi-val">Up to 754.5M</div>
+          <div class="demo-kpi-label">Rows Audited</div>
+          <div class="demo-kpi-sub">OBSERVATION table across 22 Shriners sites (BHI 2024)</div>
+        </div>
+        <div class="demo-kpi">
+          <div class="demo-kpi-val">7,125 / 220,208</div>
+          <div class="demo-kpi-label">Shared ICD-9 &amp; ICD-10 Concepts</div>
+          <div class="demo-kpi-sub">METRIC vocabulary overlap audit (BHI 2025 Table I)</div>
+        </div>
+      </div>
+
+    <figure class="demo-figure-card">
+      <img src="{{ '/assets/img/papers/bhi2025_overview_wide.webp' | relative_url }}" alt="Shriners Children's MS Fabric OHDSI DQD and METRIC implementation overview" loading="lazy">
+      <figcaption>
+        Architecture of the Python-ported OHDSI Data Quality Dashboard (DQD) and METRIC Trustworthy AI extension
+        deployed inside Shriners Children's secure Microsoft Fabric environment (IEEE BHI 2025, Fig. 1).
+      </figcaption>
+    </figure>
+
+    <div class="demo-section">
+      <h2>IEEE BHI 2024 Table III Explorer: Shriners RDW vs. European EHDEN Network (21 Exact Check Types)</h2>
+      <p class="demo-section-lead">
+        Filter all 21 active OHDSI DQD check types (1,325 executed checks on Shriners Children's legacy OMOP RDW vs.
+        14,200 checks across EHDEN first DQD runs). Highlighted delta pills follow Table III's &plusmn;10% benchmark threshold.
+      </p>
+
+      <div class="demo-toolbar">
+        <div class="demo-seg-group" role="group" aria-label="Filter DQD checks by category">
+          <button type="button" class="demo-seg-btn is-active" data-dqd-cat="all">All 21 (1,325)</button>
+          <button type="button" class="demo-seg-btn" data-dqd-cat="Conformance">Conformance (678)</button>
+          <button type="button" class="demo-seg-btn" data-dqd-cat="Completeness">Completeness (279)</button>
+          <button type="button" class="demo-seg-btn" data-dqd-cat="Plausibility">Plausibility (368)</button>
+        </div>
+
+        <div class="demo-seg-group" role="group" aria-label="Sort DQD checks">
+          <button type="button" class="demo-seg-btn is-active" data-dqd-sort="gap">Largest Gap vs. EHDEN</button>
+          <button type="button" class="demo-seg-btn" data-dqd-sort="lowest">Lowest Pass Rate</button>
+          <button type="button" class="demo-seg-btn" data-dqd-sort="checks">Most Checks</button>
+          <button type="button" class="demo-seg-btn" data-dqd-sort="alpha">Alphabetical</button>
+        </div>
+      </div>
+
+      <div id="dqd-table-summary" class="demo-inline-meta"></div>
+
+      <div class="demo-table-wrap">
+        <table class="demo-table" id="dqd-table">
+          <thead>
+            <tr>
+              <th scope="col">OHDSI DQD Check Type</th>
+              <th scope="col">Category</th>
+              <th scope="col" class="num">Shriners Checks</th>
+              <th scope="col" class="num">Shriners % Passed</th>
+              <th scope="col" class="num">EHDEN Total (Mean/Site)</th>
+              <th scope="col" class="num">EHDEN % Passed</th>
+              <th scope="col" class="num">Delta vs. EHDEN</th>
+            </tr>
+          </thead>
+          <tbody id="dqd-table-body"></tbody>
+          <tfoot id="dqd-table-foot"></tfoot>
+        </table>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <div class="demo-two-col">
+        <div class="demo-card">
+          <h3>BHI 2024 Table II Category Breakdown &amp; BHI 2025 Upgrade</h3>
+          <p class="demo-card-sub">
+            Exact Verification vs. Validation pass rates on Shriners' initial Cerner-mapped OMOP RDW (1,325 active checks,
+            401 removed due to missing v5.2 tables/columns, 1,726 total) alongside the BHI 2025 OMOP v5.4 modernization delta.
+          </p>
+          <div id="dqd-table2-host"></div>
+          <div id="dqd-v54-delta-host"></div>
+        </div>
+
+        <div class="demo-card">
+          <h3>Scale of Audited OMOP Tables &amp; METRIC Vocabulary Overlap</h3>
+          <p class="demo-card-sub">
+            Row volumes evaluated in IEEE BHI 2024 Fig. 4 (log-scaled bar widths for readability) and ICD-9 vs. ICD-10
+            OMOP concept overlap from IEEE BHI 2025 Table I (RQ3 Timeliness).
+          </p>
+          <div id="dqd-scale-host"></div>
+          <div id="dqd-metric-overlap-host"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: aim2_compare Clinician Notes-vs-OMOP Cohort Concordance Studio -->
+  <section id="panel-concordance" class="demo-panel" role="tabpanel" aria-label="aim2_compare Notes-vs-OMOP Cohort Concordance Studio">
+    <div class="demo-section">
+      <h2><code>aim2_compare</code>: Clinician Notes-vs-OMOP Cohort Concordance Studio</h2>
+      <p class="demo-section-lead">
+        Client-side port of our Streamlit clinician review workflow (<code>streamlit_app.py</code> &amp; <code>schemas.py</code>).
+        Select a <strong>100% synthetic Synthea</strong> pediatric spine or Craniofacial Microsomia (CFM) patient below, then click
+        any highlighted clinical note span, OMOP structured row, or match edge to inspect OHDSI Athena <code>RelationTier</code>
+        linkage, cohort inclusion/exclusion impact, and LLM <code>AnnotationCategory</code> consistency calls.
+      </p>
+
+      <div class="demo-toolbar">
+        <div id="concordance-cases" class="demo-seg-group" role="group" aria-label="Synthetic Synthea patient cases"></div>
+      </div>
+
+      <div id="concordance-verdict"></div>
+
+      <div class="demo-card" style="margin-bottom: 1rem;">
+        <div class="edge-cell-label">OHDSI Athena RelationTier Legend (Tiers 0 to 6) &amp; Cohort Badges</div>
+        <div id="concordance-legend" class="tier-legend" style="margin:0.35rem 0 0;"></div>
+      </div>
+
+      <div class="demo-two-col">
+        <div class="demo-card">
+          <div class="query-pane-head" style="margin-bottom:0.4rem;">
+            <h3 style="margin:0;">Clinical Note Canvas</h3>
+            <span class="tier-pill tier-2">100% Synthetic Synthea Record</span>
+          </div>
+          <div id="concordance-note-meta" class="demo-caption" style="margin-bottom:0.55rem;"></div>
+          <div id="concordance-note" class="note-canvas"></div>
+        </div>
+
+        <div class="demo-card">
+          <div class="query-pane-head" style="margin-bottom:0.4rem;">
+            <h3 style="margin:0;">OMOP CDM v5.4 Structured Rows</h3>
+            <span class="tier-pill">Click any matched row</span>
+          </div>
+          <div id="concordance-omop-meta" class="demo-caption" style="margin-bottom:0.55rem;"></div>
+          <div id="concordance-omop" class="omop-list"></div>
+        </div>
+      </div>
+
+      <div class="edge-inspector" id="concordance-edge-inspector">
+        <div class="query-pane-head">
+          <h3 style="margin:0;">Match Edge &amp; <code>AnnotationCategory</code> Inspector</h3>
+          <span class="tier-pill">Mirrors aim2_compare Annotation Panel</span>
+        </div>
+        <div class="demo-toolbar" style="margin-top: 0.7rem; justify-content: flex-start;">
+          <label for="concordance-edge-select" class="demo-toolbar-label">Matched concept edge:</label>
+          <select id="concordance-edge-select" class="demo-select"></select>
+        </div>
+        <div id="concordance-edge-detail" class="edge-grid"></div>
+        <div id="concordance-annotator-bar" class="demo-toolbar" style="margin: 0.85rem 0 0; justify-content: flex-start;"></div>
+      </div>
+
+      <details id="drawer-unmatched-spans" class="demo-drawer">
+        <summary id="summary-unmatched-spans">Unmatched Note Spans (no structured row found &middot; MISSING_IN_EHR)</summary>
+        <div id="list-unmatched-spans" style="margin-top:0.65rem;"></div>
+      </details>
+
+      <details id="drawer-unmatched-rows" class="demo-drawer">
+        <summary id="summary-unmatched-rows">Unmatched Structured Rows (no note mention found &middot; MISSING_IN_NOTE)</summary>
+        <div id="list-unmatched-rows" style="margin-top:0.65rem;"></div>
+      </details>
+    </div>
+  </section>
+  </div>
+</div>
