@@ -70,6 +70,7 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
           </p>
           <div class="pub-row-links">
             <a href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/benoitmarteau/cross-standard-agentic-benchmark" target="_blank" rel="noopener noreferrer">Code</a>
             <a href="{{ '/assets/Benoit_Marteau_BHI2026_Poster.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Poster</a>
           </div>
         </div>
@@ -96,6 +97,7 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
             <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">IEEE BHI 2025</a>
             <a href="https://doi.org/10.1109/BHI62660.2024.10913573" target="_blank" rel="noopener noreferrer">IEEE BHI 2024</a>
             <a href="https://doi.org/10.1109/EMBC48229.2022.9871865" target="_blank" rel="noopener noreferrer">IEEE EMBC 2022</a>
+            <a href="https://github.com/benoitmarteau/python-dqd" target="_blank" rel="noopener noreferrer">Python DQD Code</a>
           </div>
         </div>
       </article>
