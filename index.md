@@ -97,7 +97,6 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
             <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">IEEE BHI 2025</a>
             <a href="https://doi.org/10.1109/BHI62660.2024.10913573" target="_blank" rel="noopener noreferrer">IEEE BHI 2024</a>
             <a href="https://doi.org/10.1109/EMBC48229.2022.9871865" target="_blank" rel="noopener noreferrer">IEEE EMBC 2022</a>
-            <a href="https://github.com/benoitmarteau/python-dqd" target="_blank" rel="noopener noreferrer">Python DQD Code</a>
           </div>
         </div>
       </article>
