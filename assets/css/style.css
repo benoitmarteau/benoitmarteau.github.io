@@ -224,6 +224,12 @@ input:focus-visible {
   color: var(--ink-subtle);
 }
 
+.bio-text p.bio-market {
+  font-size: 0.95rem;
+  color: var(--ink-subtle);
+  margin: 0.15rem 0 0;
+}
+
 .bio-text p:last-of-type {
   margin-bottom: 0;
 }
@@ -310,6 +316,15 @@ input:focus-visible {
   font-size: 0.96rem;
   color: var(--ink-subtle);
   line-height: 1.65;
+}
+
+.section-head + .section-lead {
+  margin: 0.55rem 0 0;
+  max-width: 66ch;
+}
+
+.section-lead + .sub-section-title {
+  margin-top: 1.55rem;
 }
 
 /* ==========================================================================

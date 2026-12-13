@@ -16,13 +16,15 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
         <p>
           I am an ECE Ph.D. student at Georgia Tech advised by <a href="https://miblab.bme.gatech.edu/" target="_blank" rel="noopener noreferrer">May D. Wang</a>. Previously, I earned dual engineering degrees from Georgia Tech and Arts et M&eacute;tiers ParisTech, and worked on industrial IoT anomaly detection with interpretable ML at Cisco Systems in France.
         </p>
+        <p class="bio-market">
+          On the 2027 market for Research Scientist, Applied Scientist, and ML Engineer roles, as well as Summer 2027 research internships (U.S. Citizen).
+        </p>
         <div class="bio-links">
           <a href="mailto:bmarteau3@gatech.edu">Email</a>
           <a href="https://scholar.google.com/citations?user=zZOwNpAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
           <a href="https://github.com/benoitmarteau" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://www.linkedin.com/in/benoit-marteau/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="{{ '/assets/Benoit_Marteau_Resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume</a>
-          <a href="{{ '/assets/Benoit_Marteau_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV</a>
         </div>
       </div>
 
@@ -42,8 +44,11 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
       <h2 class="section-title">Selected Work</h2>
       <span class="section-hint">Click any figure to enlarge</span>
     </div>
+    <p class="section-lead">
+      Current manuscripts under double-blind review study physical dynamics versus appearance shortcuts in self-supervised video world models and post-hoc uncertainty calibration from record-level data-quality signals, alongside ongoing 10,000-patient cross-source EHR concordance analysis.
+    </p>
 
-    <h3 class="sub-section-title">Clinical Data Quality &amp; Evaluation</h3>
+    <h3 class="sub-section-title">Data Reliability &amp; Agentic AI Evaluation</h3>
     <div class="selected-pub-list">
 
       <article class="selected-pub-row">
@@ -65,6 +70,7 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
           </p>
           <div class="pub-row-links">
             <a href="https://openreview.net/forum?id=VCtNPy6mYz" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="{{ '/assets/Benoit_Marteau_BHI2026_Poster.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Poster</a>
           </div>
         </div>
       </article>
@@ -84,7 +90,7 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
             <span>IEEE EMBS Int. Conf. on Biomedical and Health Informatics (BHI), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Ports 1,798 OHDSI Data Quality Dashboard checks to Python on Microsoft Fabric across 22 Shriners hospitals, lifting OMOP CDM v5.4 pass rates from 84.78% to 88.88%.
+            Ports 1,798 OHDSI Data Quality Dashboard checks to Python on Microsoft Fabric across 22 Shriners hospitals (up to 750M data points, supporting a funded $500K+ grant), lifting OMOP CDM v5.4 pass rates from 84.78% to 88.88%.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/BHI67747.2025.11269482" target="_blank" rel="noopener noreferrer">IEEE BHI 2025</a>
@@ -138,7 +144,7 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
             <span>IEEE Int. Symp. on Biomedical Imaging (ISBI), 2025</span>
           </div>
           <p class="pub-row-takeaway">
-            Translates 58-marker multiplexed immunofluorescence tissue images into virtual H&amp;E pathology stains with a U-Net, cutting training time by 44% compared with a GAN baseline.
+            Translates 58-marker multiplexed immunofluorescence tissue images into virtual H&amp;E pathology stains with a U-Net, cutting training time by 44% compared with a GAN baseline and showing that just 2 of the 58 markers suffice.
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ISBI60581.2025.10981135" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -171,30 +177,7 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
           <div class="pub-row-links">
             <a href="https://doi.org/10.1109/ICIR68135.2025.11361561" target="_blank" rel="noopener noreferrer">IEEE ICIR 2025</a>
             <a href="https://doi.org/10.1109/MPULS.2026.3716805" target="_blank" rel="noopener noreferrer">IEEE Pulse 2026</a>
-            <a href="https://github.com/benoitmarteau/sam3-sam3d-pipeline" target="_blank" rel="noopener noreferrer">2D-to-3D Code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="selected-pub-row">
-        <div class="pub-thumb">
-          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2025_speech2mesh.webp' | relative_url }}" data-zoom-cap="Generative Speech-to-Mesh AI Pipeline (IEEE ICIR 2025): voice-driven 3D object synthesis for personalized Meta Quest 3 VR rehabilitation." aria-label="Enlarge figure: Generative Speech-to-Mesh">
-            <img src="{{ '/assets/img/papers/icir2025_speech2mesh.webp' | relative_url }}" alt="Generative speech-to-mesh pipeline figure from IEEE ICIR 2025" loading="lazy">
-          </button>
-        </div>
-        <div class="pub-body">
-          <div class="pub-row-title">
-            <a href="https://doi.org/10.1109/ICIR68135.2025.11361600" target="_blank" rel="noopener noreferrer">Generative Speech-to-Mesh AI Pipeline for Personalized VR Experience</a>
-          </div>
-          <div class="pub-row-authors">Tan SQY*, <strong>Marteau BL*</strong>, Chouhan NS, Yuan Y, Hornback A, Zhong Y, Donahue S, Chafetz R, Wang MD</div>
-          <div class="pub-row-venue">
-            <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2025</span>
-          </div>
-          <p class="pub-row-takeaway">
-            Generates personalized 3D objects from spoken prompts by chaining speech recognition, image synthesis, and image-to-3D reconstruction inside a Meta Quest 3 rehabilitation environment.
-          </p>
-          <div class="pub-row-links">
-            <a href="https://doi.org/10.1109/ICIR68135.2025.11361600" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/benoitmarteau/sam3-sam3d-pipeline" target="_blank" rel="noopener noreferrer">SAM3 + SAM3D Code</a>
           </div>
         </div>
       </article>
@@ -277,31 +260,6 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
 
       <article class="selected-pub-row">
         <div class="pub-thumb">
-          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2026_bridge.webp' | relative_url }}" data-zoom-cap="BRIDGE (IEEE ICIR 2026 Best Paper Award): bidirectional XR-to-FHIR gateway closing the clinical workflow loop." aria-label="Enlarge figure: BRIDGE Bidirectional XR-FHIR Gateway">
-            <img src="{{ '/assets/img/papers/icir2026_bridge.webp' | relative_url }}" alt="Bidirectional XR-FHIR gateway architecture figure from BRIDGE" loading="lazy">
-          </button>
-        </div>
-        <div class="pub-body">
-          <div class="pub-row-title">
-            <a href="https://doi.org/10.1109/ICIR70631.2026.11628125" target="_blank" rel="noopener noreferrer">BRIDGE: A Bidirectional Reality and Informatics Data GatEway for Closing the Clinical Workflow Loop in XR</a>
-          </div>
-          <div class="pub-row-authors">Liang Y, Tan SQY, <strong>Marteau B</strong>, Hornback A, Sathu H, Pahys JM, Hwang SW, Brenn B, Hilton C, Wang MD</div>
-          <div class="pub-row-venue">
-            <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2026</span>
-            <span class="award-sep" aria-hidden="true">&middot;</span>
-            <span class="award-text">Best Paper Award</span>
-          </div>
-          <p class="pub-row-takeaway">
-            Extends the EXR platform with a bidirectional XR-to-FHIR gateway so measurements and annotations captured inside the headset synchronize back to live clinical EHR records.
-          </p>
-          <div class="pub-row-links">
-            <a href="https://doi.org/10.1109/ICIR70631.2026.11628125" target="_blank" rel="noopener noreferrer">Paper</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="selected-pub-row">
-        <div class="pub-thumb">
           <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/acl2026_toe.webp' | relative_url }}" data-zoom-cap="Tree-of-Evidence (ACL 2026 Findings): sparse evidence search for faithful multimodal clinical grounding." aria-label="Enlarge figure: Tree-of-Evidence">
             <img src="{{ '/assets/img/papers/acl2026_toe.webp' | relative_url }}" alt="Overview figure for Tree-of-Evidence multimodal grounding" loading="lazy">
           </button>
@@ -319,83 +277,36 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
           </p>
           <div class="pub-row-links">
             <a href="https://doi.org/10.18653/v1/2026.findings-acl.1460" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/micknn/Tree-of-Evidence-ToE" target="_blank" rel="noopener noreferrer">Code</a>
           </div>
         </div>
       </article>
 
-    </div>
-  </div>
-</section>
-
-<section id="publications" class="section">
-  <div class="container">
-    <h2 class="section-title">Publications</h2>
-    <p class="section-lead">
-      Chronological list (<span class="footnote-star">*</span> denotes equal contribution). Full citation metrics are available on <a href="https://scholar.google.com/citations?user=zZOwNpAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
-    </p>
-
-    <div class="pub-controls-inline" aria-label="Filter publications">
-      <div class="pub-filter-tabs" id="pub-role-filters" role="group" aria-label="Publication categories">
-        <button type="button" class="filter-tab is-active" data-pub-filter="all">All (50)</button>
-        <button type="button" class="filter-tab" data-pub-filter="lead">First &amp; Co-First (11)</button>
-        <button type="button" class="filter-tab" data-pub-filter="award">Awards (2)</button>
-        <button type="button" class="filter-tab" data-pub-filter="journal">Journals (8)</button>
-      </div>
-      <div class="pub-search-wrap">
-        <span id="pub-count" class="pub-count" aria-live="polite" hidden></span>
-        <input type="search" id="pub-search" class="pub-search-input" placeholder="Filter..." aria-label="Filter publications">
-      </div>
-    </div>
-
-    <div id="pub-list-container">
-      {% assign current_year = "" %}
-      {% for pub in site.data.publications %}
-        {% assign pub_year = pub.year | append: "" %}
-        {% if pub_year != current_year %}
-          {% if current_year != "" %}
-            </ul>
-          </div>
-          {% endif %}
-          <div class="publication-year-group" data-year="{{ pub_year }}">
-            <h3 class="publication-year-header">{{ pub_year }}</h3>
-            <ul class="publication-list">
-          {% assign current_year = pub_year %}
-        {% endif %}
-
-        <li class="publication-item"
-            data-id="{{ pub.id }}"
-            data-role="{{ pub.role }}"
-            data-kind="{{ pub.kind }}"
-            data-award="{% if pub.award != '' %}yes{% else %}no{% endif %}"
-            data-title="{{ pub.title | escape }}"
-            data-authors-plain="{{ pub.authors | strip_html | escape }}"
-            data-venue="{{ pub.venue | escape }}"
-            data-year="{{ pub.year }}"
-            data-doi="{{ pub.doi }}"
-            data-link="{{ pub.link }}">
-          <div class="pub-title-line">
-            {% if pub.link and pub.link != "" %}
-              <a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
-            {% else %}
-              <span>{{ pub.title }}</span>
-            {% endif %}
-            {% if pub.award != "" %}
-              <span class="award-sep" aria-hidden="true">&middot;</span>
-              <span class="award-text">{{ pub.award }}</span>
-            {% endif %}
-          </div>
-          <div class="pub-meta-line">
-            {{ pub.authors }}. <em>{{ pub.venue }}</em>
-            <span class="pub-inline-actions">{% if pub.link and pub.link != "" %}<a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">Paper</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}{% if pub.pmid and pub.pmid != "" %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ pub.pmid }}/" target="_blank" rel="noopener noreferrer">PMID: {{ pub.pmid }}</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}{% if pub.pmcid and pub.pmcid != "" %}<a href="https://pmc.ncbi.nlm.nih.gov/articles/{{ pub.pmcid }}/" target="_blank" rel="noopener noreferrer">{{ pub.pmcid }}</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}<button type="button" class="bib-btn" data-copy-bib="{{ pub.id }}">BibTeX</button></span>
-          </div>
-        </li>
-      {% endfor %}
-          </ul>
+      <article class="selected-pub-row">
+        <div class="pub-thumb">
+          <button type="button" class="fig-zoom-trigger" data-zoom-src="{{ '/assets/img/papers/icir2026_bridge.webp' | relative_url }}" data-zoom-cap="BRIDGE (IEEE ICIR 2026 Best Paper Award): bidirectional XR-to-FHIR gateway closing the clinical workflow loop." aria-label="Enlarge figure: BRIDGE Bidirectional XR-FHIR Gateway">
+            <img src="{{ '/assets/img/papers/icir2026_bridge.webp' | relative_url }}" alt="Bidirectional XR-FHIR gateway architecture figure from BRIDGE" loading="lazy">
+          </button>
         </div>
-    </div>
+        <div class="pub-body">
+          <div class="pub-row-title">
+            <a href="https://doi.org/10.1109/ICIR70631.2026.11628125" target="_blank" rel="noopener noreferrer">BRIDGE: A Bidirectional Reality and Informatics Data GatEway for Closing the Clinical Workflow Loop in XR</a>
+          </div>
+          <div class="pub-row-authors">Liang Y, Tan SQY, <strong>Marteau BL</strong>, Hornback A, Sathu H, Pahys JM, Hwang SW, Brenn B, Hilton C, Wang MD</div>
+          <div class="pub-row-venue">
+            <span>IEEE Int. Conf. on Intelligent Reality (ICIR), 2026</span>
+            <span class="award-sep" aria-hidden="true">&middot;</span>
+            <span class="award-text">Best Paper Award</span>
+          </div>
+          <p class="pub-row-takeaway">
+            Extends the EXR platform with a bidirectional XR-to-FHIR gateway so measurements and annotations captured inside the headset synchronize back to live clinical EHR records.
+          </p>
+          <div class="pub-row-links">
+            <a href="https://doi.org/10.1109/ICIR70631.2026.11628125" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </div>
+      </article>
 
-    <div id="pub-empty" class="pub-empty" hidden>
-      No publications match the current filter. <button type="button" id="pub-reset-btn" class="pub-reset-btn">Reset</button>
     </div>
   </div>
 </section>
@@ -483,6 +394,79 @@ description: "Ph.D. Student in Electrical and Computer Engineering at Georgia Te
           </li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="section">
+  <div class="container">
+    <h2 class="section-title">Publications</h2>
+    <p class="section-lead">
+      Chronological list (<span class="footnote-star">*</span> denotes equal contribution). Full citation metrics are available on <a href="https://scholar.google.com/citations?user=zZOwNpAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+    </p>
+
+    <div class="pub-controls-inline" aria-label="Filter publications">
+      <div class="pub-filter-tabs" id="pub-role-filters" role="group" aria-label="Publication categories">
+        <button type="button" class="filter-tab is-active" data-pub-filter="all">All (50)</button>
+        <button type="button" class="filter-tab" data-pub-filter="lead">First &amp; Co-First (11)</button>
+        <button type="button" class="filter-tab" data-pub-filter="award">Awards (2)</button>
+        <button type="button" class="filter-tab" data-pub-filter="journal">Journals (8)</button>
+      </div>
+      <div class="pub-search-wrap">
+        <span id="pub-count" class="pub-count" aria-live="polite" hidden></span>
+        <input type="search" id="pub-search" class="pub-search-input" placeholder="Filter..." aria-label="Filter publications">
+      </div>
+    </div>
+
+    <div id="pub-list-container">
+      {% assign current_year = "" %}
+      {% for pub in site.data.publications %}
+        {% assign pub_year = pub.year | append: "" %}
+        {% if pub_year != current_year %}
+          {% if current_year != "" %}
+            </ul>
+          </div>
+          {% endif %}
+          <div class="publication-year-group" data-year="{{ pub_year }}">
+            <h3 class="publication-year-header">{{ pub_year }}</h3>
+            <ul class="publication-list">
+          {% assign current_year = pub_year %}
+        {% endif %}
+
+        <li class="publication-item"
+            data-id="{{ pub.id }}"
+            data-role="{{ pub.role }}"
+            data-kind="{{ pub.kind }}"
+            data-award="{% if pub.award != '' %}yes{% else %}no{% endif %}"
+            data-title="{{ pub.title | escape }}"
+            data-authors-plain="{{ pub.authors | strip_html | escape }}"
+            data-venue="{{ pub.venue | escape }}"
+            data-year="{{ pub.year }}"
+            data-doi="{{ pub.doi }}"
+            data-link="{{ pub.link }}">
+          <div class="pub-title-line">
+            {% if pub.link and pub.link != "" %}
+              <a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
+            {% else %}
+              <span>{{ pub.title }}</span>
+            {% endif %}
+            {% if pub.award != "" %}
+              <span class="award-sep" aria-hidden="true">&middot;</span>
+              <span class="award-text">{{ pub.award }}</span>
+            {% endif %}
+          </div>
+          <div class="pub-meta-line">
+            {{ pub.authors }}. <em>{{ pub.venue }}</em>
+            <span class="pub-inline-actions">{% if pub.link and pub.link != "" %}<a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">Paper</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}{% if pub.pmid and pub.pmid != "" %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ pub.pmid }}/" target="_blank" rel="noopener noreferrer">PMID: {{ pub.pmid }}</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}{% if pub.pmcid and pub.pmcid != "" %}<a href="https://pmc.ncbi.nlm.nih.gov/articles/{{ pub.pmcid }}/" target="_blank" rel="noopener noreferrer">{{ pub.pmcid }}</a><span class="pub-sep" aria-hidden="true">&middot;</span>{% endif %}<button type="button" class="bib-btn" data-copy-bib="{{ pub.id }}">BibTeX</button></span>
+          </div>
+        </li>
+      {% endfor %}
+          </ul>
+        </div>
+    </div>
+
+    <div id="pub-empty" class="pub-empty" hidden>
+      No publications match the current filter. <button type="button" id="pub-reset-btn" class="pub-reset-btn">Reset</button>
     </div>
   </div>
 </section>
